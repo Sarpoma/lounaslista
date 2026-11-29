@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T15:08:43+02:00",
- "weekStart": "2026-11-23",
+ "generatedAt": "2026-11-29T19:28:28+02:00",
+ "weekStart": "2026-11-30",
  "locations": [
   {
    "id": "linnakallio",
@@ -98,11 +98,11 @@
    "id": "tiina",
    "name": "Tiinan Kotiruoka",
    "url": "https://tiinankotiruoka.fi/lounas-linnakallio/",
-   "location": "linnakallio",
+   "location": "",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
@@ -547,62 +547,62 @@
    "hours": "ma-pe 10:00-13:30",
    "status": "ok",
    "error": null,
-   "week": "2026-11-23",
+   "week": "2026-11-30",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "items": [
-      "pad thai chicken L paistettua nuudelia, kanaa",
-      "jauhelihapihvit kermaisessa kastikkeessa L,G",
-      "kookos-possukastike M,G",
+      "lasagne L",
+      "broileria inkivääri-kookos L,G",
+      "uunimakkara juustoinen ja paprikainen L,G",
       "kermainen lohikeitto L,G"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-11-24",
+     "date": "2026-12-01",
      "items": [
-      "pyttipannu L,G ja paistettu muna",
-      "jauhelihakastike L",
-      "naudan viipalemaksaa ja sipulia L,G",
-      "peruna-purjososekeitto L,G"
+      "lihapullat ja rosepippurikastike L,G",
+      "moskovan pata L,G smetana-lihapata",
+      "makaronilaatikko L",
+      "palsternakka-inkiväärisosekeitto L,G"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-11-25",
+     "date": "2026-12-02",
      "items": [
-      "kinkku-ananas-aurajuusto pizzaa L",
-      "lohikiusaus L,G",
-      "sianlihakastike M,G",
-      "makkarakeitto M,G"
+      "jauhelihachili L,G cheddarkastike ja maissilastuja",
+      "pippurikanaa L,G",
+      "porokiusaus L,G",
+      "nakkikeitto M,G"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-11-26",
+     "date": "2026-12-03",
      "items": [
-      "porsaan paneroitu leike L (pyydä G) talon aioli",
-      "butter chicken L,G basmatiriisi",
-      "chilinen pepperonipasta L parmesania",
+      "porsaan paneroitu leike L (pyydä G) savuchilimajoneesi",
+      "chipotle kanankoipipalaset M,G",
+      "jauheliha-viipaleperunalaatikko L,G",
       "hernekeitto M,G ja pannari L (pyydä G)"
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-11-27",
+     "date": "2026-12-04",
      "items": [
-      "uunilohifilee L,G",
-      "naudan entrecote L,G punaviinikastike",
-      "tattirisotto L,G",
-      "perjantaisin jäätelöä ja karkkibuffa"
+      "mehevä bbq-grillikylki M,G",
+      "fetabroileria L,G",
+      "timjami-parmesanperunat L,G",
+      "lohi pad thai L"
      ]
     }
    ]
