@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T23:27:39+02:00",
+ "generatedAt": "2026-12-04T12:59:48+02:00",
  "weekStart": "2026-11-30",
  "locations": [
   {
@@ -111,12 +111,12 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "TexMex-uunimakkaraa (nachoja, salsaa, jalapenoa) & kermaiset perunat G, L",
-      "Paahdettua broileria kermaisessa Hollandaise-kastikkeessa & basmatiriisi G",
-      "Pasta Carbonara hitokseen pekonilla & parmesaanilla L",
-      "Lihapullat kastikkeessa G, L",
-      "Hunajalla marinoidut & paahdetut kukkakaalit G, M",
-      "Jauhelihallinen-kaalikeitto G, M"
+      "Alku-jälkkäri HooKoo-Blöö eli juustoisen kermainen uunimakkara G, L",
+      "Paahdettua broilerin poikaa karamelli kastikkeessa & paprikariisi G, L",
+      "Piukalla kinkulla & herkkusienellä kruunattua kermaista pastaa L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Paahdetut punajuurilohkot tuoreella timjamilla G, L",
+      "Juustoinen savuporokeitto nokareella smetanaa G, L"
      ]
     },
     {
@@ -124,12 +124,12 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Yöhön unohdettua possua kermaisessa kolmenpippurin kastikkeessa & lohkoperunat G, L",
-      "Oikeassa voissa paistettua & paneroitua puna-ahventa L + tillitartardippi G, L",
-      "Lämpöisen tuntuiset lämpimät voileivät jauhelihapihvillä & ananaksella & kirsikalla +currymajo",
-      "Lihapullat kastikkeessa G, L",
-      "Paahdettua punajuurta aurajuustolla aateloituna G, L",
-      "Kermainen riistakeitto G, L"
+      "Pitaleipää & kanakebabbia, tomaattikastiketta, valkosipulijogurttia yms.",
+      "Grillattua porsaan kylkee tummassa BBQ-kastikkeessa & kermaiset perunat G, L",
+      "Köökin omavalintainen pizza L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Höyrytettyä parsakaalia sormisuolalla G, M",
+      "Perus nakkikeitto G, M"
      ]
     },
     {
@@ -137,12 +137,12 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Oman keittiön jauhelihapihvit paahdetulla sipulilla & Monterey Jack-- juustolla G, L",
-      "Broilerin paahdetut sisäfileet Texas Pete HOT kastikkeessa & paistettu riisi G, L",
-      "Köökin omavalintainen pizza L",
-      "Lihapullat kastikkeessa G, L",
-      "Juustoinen kasvisgratiini isolla juustolla G, L",
-      "Mausteisempi katkarapukeitto G, L"
+      "Grillimaustettua & grillattua grillilohta & tartardippi G, L",
+      "Broilerin paahdetut sisäfileet Teriyakikastikkeessa & paistettu riisi G, L",
+      "Köökinkin omavalintainen pizza L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Tuoretta paprikaa & kesäkurpitsaa & herkkusientä paistettuna G, M",
+      "Jauhelihallinen gulassikeitto G, M"
      ]
     },
     {
@@ -150,12 +150,12 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Ikeniä kolisuttavat porsaan suussa sulavat ribsit tummassa Cola-kastikkeessa G, L",
-      "Paremman makkaratehtaan makkarapihvit kaikilla mausteilla L & kermaiset perunat G, L",
-      "Köökin omavalintainen pizza L",
-      "Lihapullat kastikkeessa G, L",
-      "Hunajaisen rouskuttajan maalaistyyliset rakuunaporkkanat G, M",
-      "Hernekeitto G, M (saa kasvis) ja pannari L saa glut."
+      "Grillattua possua & sikaa Paholaisen-kastikkeessa & kermaiset perunat G, L",
+      "Broilerin rapsakkaa Cordon Bleuuuu & mangocurrydippinen L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Höyrytettyä kukkakaalia & herneitä keventäjän suolalla G, M",
+      "Hernekeitto G, M (saa kasvis)",
+      "Oman leipurin pannukakku & marjahillo L, saa glut."
      ]
     },
     {
@@ -163,12 +163,12 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Pitkään tikkuun ahdettua kanaa ”Satay” thai paistoi-kastikkeessa G, L",
-      "Oman pannun rapsakka porsaan leike & tuhdimpi BBQ-dippi G, L",
-      "Lihapullat kastikkeessa G, L",
-      "Broilerin siivet a´la SIIPIWEIKKOJEN soosi ja ranskikset G, M",
-      "Voissa pyöritettyjä maissinpätkiä kevyellä suolalla G, L",
-      "Kireämmän kirjanpitäjän kermainen kate kasvissosekeitto nokareella voita G, L"
+      "Paremman pannun porsaan paistettu & paneroitu leike + BBQ-dippi L",
+      "Töttöröö & Tiinan tortilla buffaa jauhelihalla & kanalla + muut höysteet L",
+      "Broilerin siivet a´la Siipiweikkojen soossi & ranskikset G, M",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Ainakin suolalla marinoidut pölkkypäiden juurespölkyt keittiön tapaan G, L",
+      "Täyteläisen tuhti tomaattikeitto G, L"
      ]
     }
    ]
@@ -312,10 +312,10 @@
      "date": "2026-12-04",
      "items": [
       "KREIKKALAINEN PÄIVÄ!",
-      "Kana gyros L,MU",
+      "Kana gyros M,G,MU",
       "Tzaziki L, G, MU",
       "Ranskalaisia",
-      "Stifado kreikkalainen pata M,G,MU",
+      "Hirino Stifado kreikkalainen pata M,G,MU",
       "Lihapyörykät pippurikermakastike ja muusi L,G,MU"
      ]
     }
@@ -723,10 +723,10 @@
      "label": "Keskiviikko",
      "date": "2026-12-02",
      "items": [
-      "Perinteistä liha-kaalilaatikkoa",
       "Teriyakilohta",
+      "Perinteistä liha-kaalilaatikkoa",
       "Itte tehtyjä yrtti-porkkanaohukaisia",
-      "Kermaperunoita",
+      "Yrttiperunaa",
       "Grillattua fenkolia",
       "Puolukkasurvosta",
       "Omena-kaurahiutalepaistosta",
@@ -739,8 +739,8 @@
      "label": "Torstai",
      "date": "2026-12-03",
      "items": [
-      "Tonnikalapizzaa",
       "Jauhelihamureketta",
+      "Tonnikalapizzaa",
       "Kasviskaalikääryleitä",
       "Perunamuusia",
       "Paahdettua porkkanaa",
@@ -934,9 +934,9 @@
      "items": [
       "Porsaan leikettä ja valkosipuli dibbiä",
       "Kanan paistileikettä ja choron kastiketta",
-      "Jauheliha tortillavuoka",
+      "Juusto gratinoitu jauheliha tortillavuoka",
       "mac and cheese",
-      "Papu-kasvis höystö.",
+      "Tomaattinen papukastike.",
       "Paahdetut tuoreet kasvikset",
       "Kinuski pehmis"
      ]
