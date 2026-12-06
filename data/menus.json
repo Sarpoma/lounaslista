@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:08:01+02:00",
+ "generatedAt": "2026-12-06T19:42:09+02:00",
  "weekStart": "2026-11-30",
  "locations": [
   {
@@ -477,12 +477,12 @@
      "date": null,
      "items": [
       "Kermainen lohikeitto tuoreella tillillä (L, G)",
-      "Kievin kanaa (sis. vehnää), perunamuusia (L, G) persiljadippiä (L, G)",
-      "Perinteistä karjalanpaistia (M, G) puolukkahilloa (M, G)",
-      "Valkoviini-voikastikkeella viimeisteltyä uunikalaa (L, G)",
-      "Paneer mater masala -pataa, korianteria ja inkivääriä (G), basmatiriisiä(M,G)",
-      "Tuoretta kasvispaistosta (M, VE, G)",
-      "Mango-passionrahkaa (L, G)"
+      "Paahdettu broilerin paistileike kolmen pippurin kastikkeella (L, G), valkosipuliperunat (M,G,Ve)",
+      "Talon pyttipannu paistetulla kananmunalla (L, G)",
+      "Rapeaksi paneroitu kalaleike (L), tartarkastike (L, G)",
+      "Valkosipulilla ja yrteillä maustettu artisokka-jalotofuvuoka (VE, G) jasmiiniriisi (M, G)",
+      "Paahdetut tuoreet kasvikset (M, G, VE)",
+      "Kuningatarkiisseli (M, G), kanelivaahto (L)"
      ]
     },
     {
@@ -490,13 +490,13 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Pinaattikeittoa ja keitetty kananmuna (L, G)",
-      "Grillattua porsaan kassleria ja béarnaisekastiketta (L, G), uunilohkoperunoita (M, G)",
-      "Herkullista Chicken Tikka Masalaa (L, G), basmatiriisiä (M, G)",
-      "Lohi-tonnikalalasagnea (L)",
-      "Kolmen kaalin gratiinia (kukkakaali, parsakaali ja ruusukaali) kaurakermalla (L, G)",
-      "Paahdettuja tuoreita kasviksia (M, VE, G)",
-      "Talon mustikkapiirakkaa (L) ja vaniljakastiketta (L, G)"
+      "Tomaattikeitto (L, G) talon krutongit",
+      "Perinteinen riistakäristys (M, G), perunamuusi (L, G), puolukkahillo (M, G)",
+      "Intialainen, keskitulinen Chicken Tikka Karahi Masala (L, G), sahramiriisi (M, G)",
+      "Kermainen savulohipastavuoka (L)",
+      "Tuorejuustolla ja pinaatilla täytetyt paprikat (G), mangosalsa (M, G,Ve)",
+      "Grillatut tuoreet kasvikset (M, G, VE)",
+      "Kinuski-valkosuklaarahka (G)"
      ]
     },
     {
@@ -504,13 +504,13 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Mustajuuri-porkkanasosekeittoa (L, G)",
-      "Uunipaahdettua lohta, voi-sahramikastiketta (L, G) tilliperunoita (M, G)",
-      "Naudan kebablastuja grillatun sipulin kera (L, G), kurkkuraitaa (L)",
-      "Punaviinissä haudutettua broileripataa (M, G), riisiä",
-      "Lehtikaaliohukaisia (L) puolukkahilloa (M, G)",
-      "Paahdettuja bataattilohkoja (M, G)",
-      "Suklaamoussea (L, G)"
+      "Maukas jauhelihakeitto (M, G)",
+      "Grillattu porsaanpihvi Dijon-kermakastikkeella (L, G), paahdetut perunat (M, G)",
+      "Paneroitu kalkkunan Cordon Bleu, yrttidippi",
+      "Uunikalaa thaimaalaisella punacurrylaseerauksella (M, G), jasmiiniriisi (M, G)",
+      "Soija-kaalilaatikko (M, G), puolukkasurvos (M, G)",
+      "Paahdetut tuoreet kasvikset (M, G, VE)",
+      "Kaura- omenapaistos (L), vaniljakastike (L,G)"
      ]
     },
     {
@@ -519,11 +519,11 @@
      "date": null,
      "items": [
       "Perinteinen savupotka-hernekeitto (M, G), hienonnettua sipulia ja sinappia (VE, G)",
-      "Talon XL-lihapullia (L, G), kantarellikermakastiketta (L, G) ja perunamuusia (L, G)",
-      "Cajun-maustettua paahdettua broilerin paistileikettä (L, G), grillattua ananasta",
-      "Uunikalaa talon pestokuorrutuksella (M, G, P)",
-      "Cloven tapaan valmistettua jalotofua ja värikästä kasvis-kikhernecurry-pataa (M, G), basmatiriisiä",
-      "Paahdettuja tuoreita kasviksia (M, VE, G)",
+      "Talon pannupihvi 100 % naudan jauhelihasta, ruskea kermakastike (L, G), basilikamuusi (L, G)",
+      "Paahdetut broilerin siivet tandoorijogurttikastikkeella (L, G), basmatiriisi(M,G,VE)",
+      "Soijalla ja valkosipulilla paahdettu kirjolohi (M, G)",
+      "Tuorejuusto-värikäs kasvispata tuore yrteillä (G)",
+      "Rosmariinilla paahdetut porkkanat (M, G)",
       "Cloven letut (L), mansikkahilloa (M, G) & kermavaahtoa (L)(G tön-vaihtoehto erillisestäkeittiöstä)"
      ]
     },
@@ -532,13 +532,13 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Värikäs avokado-saksanpähkinäsalaatti (L, G)",
-      "Hampurilainen:",
-      "Naudan jauhelihapihvi (L, G), briossisämpylä tai gluteeniton sämpylä, grillattua sipulia, pekonia ja Koskenlaskija-juustoa (L) Ranskalaiset perunat(M,G)",
-      "Butter Chicken (L, G), kurkumariisiä(M,G)",
-      "Janssonin kiusausta (L, G)",
-      "Texmex-jalotofua ja voipapupataa, tuoretta rucolaa (VE, G)",
-      "Höyrytettyjä tuoreita kasviksia (M, G, VE)"
+      "Mozzarella-juustosalaatti paahdetuilla siemenillä (G)",
+      "Rapeaksi paneroitu porsaanleike (L), kapris-maustevoi (L), yrttiperunat (M, G)",
+      "Chicken Korma broilerin sisäfileestä (L, G), basmatiriisi",
+      "Äyriäispizza jalapeenolla ja punasipulilla (L)",
+      "Paahdetut tuoreet kasvikset (M, G, VE)",
+      "Piparijuustokakku(L)",
+      "L = Laktoositon, VL = Vähälaktoosinen, G =Gluteeniton, M =Maidoton,VE=Vegaaninen, VS = Sisältää valkosipulia. Runsas lounasbuffet 13,50 €, Salaatti & keitto lounas hintaan"
      ]
     }
    ]
