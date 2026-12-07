@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T11:13:49+02:00",
+ "generatedAt": "2026-12-07T16:28:07+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -105,11 +105,11 @@
    "id": "tiina",
    "name": "Tiinan Kotiruoka",
    "url": "https://tiinankotiruoka.fi/lounas-linnakallio/",
-   "location": "linnakallio",
+   "location": "",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
@@ -587,8 +587,8 @@
      "items": [
       "joululounas KE-TO 9.-10.12. hinta 13,50€",
       "rosollia, sienisalaatti, vihersalaatti",
-      "waldorfinsalaatti (si. pähkinä ja selleriä)",
-      "kinkkua M,G, lihapullia L,G",
+      "waldorfinsalaatti L,G",
+      "kinkkua M,G, lihapullia L,G, karjalanpaisti M,G",
       "Lumon tuhti joulusinappi L,G",
       "silli-mätimousse, erilaisia sillejä, kylmäsavu- tai graavilohi",
       "kananmunia, marinoitua punasipulia ym",
@@ -604,8 +604,8 @@
      "items": [
       "joululounas KE-TO 9.-10.12. hinta 13,50€",
       "rosollia, sienisalaatti, vihersalaatti",
-      "waldorfinsalaatti (si. pähkinä ja selleriä)",
-      "kinkkua M,G, lihapullia L,G",
+      "waldorfinsalaatti L,G",
+      "kinkkua M,G, lihapullia L,G, karjalanpaisti M,G",
       "Lumon tuhti joulusinappi L,G",
       "silli-mätimousse, erilaisia sillejä, kylmäsavu- tai graavilohi",
       "kananmunia, marinoitua punasipulia ym",
@@ -910,8 +910,8 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Riistakäristystä ala FInbeef",
-      "Paahdettua tuoretta lohta",
+      "Riistakäristystä ala Finnbeef",
+      "Paahdettua tuoretta lohta ja tillipestoa",
       "Broilerkiusausta",
       "Fuudiin parempaa saaristolaislimppua ja graavilohitartaria",
       "Kukkakaaligratiinia",
@@ -954,7 +954,7 @@
       "Porsaan leikkeet ja Ranchdippi",
       "Kanakyros, pitaleipää ja talon tsatsikia",
       "Paahdettua Korian palvilihan Aurajuustomakkaraa",
-      "Halloumijuustoa vuokaa",
+      "Paahdettua vuohenjuustoa, hunajaa ja saksanpähkinää yleisön pyynnöstä",
       "Paahdetut tuoreet kasvikset",
       "Minttu-suklaapehmistä"
      ]
