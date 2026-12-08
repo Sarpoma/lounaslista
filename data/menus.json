@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T16:28:07+02:00",
+ "generatedAt": "2026-12-08T09:32:27+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -105,11 +105,11 @@
    "id": "tiina",
    "name": "Tiinan Kotiruoka",
    "url": "https://tiinankotiruoka.fi/lounas-linnakallio/",
-   "location": "",
+   "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -675,9 +675,10 @@
      "date": null,
      "items": [
       "Joululounas",
-      "Joululaatikot",
-      "Kinkkua, Karjalanpaisti",
-      "Graavilohta,rosolli, yms."
+      "Imelletty perunalaatikko, Porkkana laatikko, Lanttulaatikko",
+      "Joulukinkkua, Karjalanpaisti",
+      "Savulohi, joulusilli",
+      "Rosolli, metsäsienisalaatti"
      ]
     },
     {
@@ -926,7 +927,7 @@
      "items": [
       "Pesto-kerma kanaa rintafileestä.",
       "Jauheliha Bolognesea ja parmesan juustoa",
-      "Pepperoni-juusto sandwich ja ranch dippiä",
+      "Pepperoni-ranch-juusto sandwich",
       "Uuniperunaa ja palvikinkku-feta täyte.",
       "Paahdetut tuoreet kasvikset",
       "Spagettia"
