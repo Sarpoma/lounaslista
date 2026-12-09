@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:02:22+02:00",
+ "generatedAt": "2026-12-09T14:10:58+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -105,11 +105,11 @@
    "id": "tiina",
    "name": "Tiinan Kotiruoka",
    "url": "https://tiinankotiruoka.fi/lounas-linnakallio/",
-   "location": "",
+   "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -295,10 +295,10 @@
      "label": "Keskiviikko",
      "date": "2026-12-09",
      "items": [
-      "Kermainen pyttipannu M, G, MU",
-      "Paholaisen broileri vuohenjuustolla VL, G, MU",
+      "Kermainen pyttipannu L, G, MU",
+      "Paholaisen broileri vuohenjuustolla L, G, MU",
       "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
-      "Päivän kasvisruoka: Paholaisen soijapalat vuohenjuustolla VL, G, MU"
+      "Päivän kasvisruoka: Paholaisen soijapalat vuohenjuustolla L, G, MU"
      ]
     },
     {
@@ -310,7 +310,8 @@
       "Teriyaki kanavartaat",
       "Lihapyörykät, pippurikermakastike ja muusi L,G,MU",
       "Hernekeitto M, G, MU",
-      "Päivän kasvisruoka keittiöstä: Kermassa haudutetut kasviskaalikääryleet L,G"
+      "Päivän kasvisruoka keittiöstä: Kermassa haudutetut kasviskaalikääryleet L,G",
+      "Talon Mustikka piirakka L"
      ]
     },
     {
@@ -763,7 +764,7 @@
      "items": [
       "Bbq porsaan niska",
       "Katkarapu-sahramirisottoa",
-      "Itte tehdyt bataatti-tahinipihvit",
+      "Itte tehty porkkana-kurpitsa-tahinipihvi",
       "Green beans morning glory - vihreäpapuja thaimaalaisittain",
       "Seesamipaahdettuja perunoita",
       "Basmatiriisiä",
@@ -885,11 +886,11 @@
    "id": "fuudii",
    "name": "Lounasravintola Fuudii",
    "url": "https://www.fuudii.fi/ravintola.html?listtype=lunch&ci=0&showall=true",
-   "location": "juhanilantie",
+   "location": "",
    "area": "Vantaa",
    "hours": "ma-pe",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
