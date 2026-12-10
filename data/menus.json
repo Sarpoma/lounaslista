@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:16:30+02:00",
+ "generatedAt": "2026-12-10T12:18:02+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -108,8 +108,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -307,7 +307,8 @@
      "date": "2026-12-10",
      "items": [
       "Kermassa haudutetut kaalikääryleet ja puolukkahillo L,G,MU",
-      "Teriyaki kanavartaat",
+      "Teriyaki kanavartaat M,MU",
+      "Gluteeniton saatavilla keittiöltä",
       "Lihapyörykät, pippurikermakastike ja muusi L,G,MU",
       "Hernekeitto M, G, MU",
       "Päivän kasvisruoka keittiöstä: Kermassa haudutetut kasviskaalikääryleet L,G",
