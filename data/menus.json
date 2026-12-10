@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T16:56:13+02:00",
+ "generatedAt": "2026-12-10T21:07:34+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -108,8 +108,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
@@ -476,8 +476,8 @@
    "location": "juhanilantie",
    "area": "Vantaa",
    "hours": "ma-pe",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
@@ -964,7 +964,7 @@
       "Kanakyros, pitaleipää ja talon tsatsikia",
       "Paahdettua Korian palvilihan Aurajuustomakkaraa",
       "Paahdettua vuohenjuustoa, hunajaa ja saksanpähkinää yleisön pyynnöstä",
-      "Paahdetut tuoreet kasvikset",
+      "Paahdetut tuoreet kasvikset ja jasminriisiä",
       "Minttu-suklaapehmistä"
      ]
     }
