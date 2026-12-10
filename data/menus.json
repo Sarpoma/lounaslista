@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T12:18:02+02:00",
+ "generatedAt": "2026-12-10T16:56:13+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -320,7 +320,13 @@
      "label": "Perjantai",
      "date": "2026-12-11",
      "items": [
-      "JOULULOUNAS!"
+      "Runsas jouluinen salaattipöytä",
+      "Joulukinkkua ja sinappikastiketta L, G, MU",
+      "Smetanakuorrutettua uunilohta L, G, MU",
+      "Lanttulaatikkoa L, G, MU",
+      "Imellettyä perunalaatikkoa L, MU",
+      "Porkkanalaatikkoa L, G, MU",
+      "Keitettyjä tilliperunoita M, G, MU"
      ]
     }
    ]
