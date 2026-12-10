@@ -119,11 +119,8 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"  ! {spec['name']}: {exc}", file=sys.stderr)
 
         if markup is None:
-            result = Result(
-                id=spec["id"], name=spec["name"], url=spec["url"],
-                area=spec.get("area", ""), hours=spec.get("hours", ""),
-                status="error", error="site unreachable",
-            )
+            result = _blank(spec)
+            result.status, result.error = "error", "site unreachable"
         else:
             result = scrape_one(spec, markup)
 
@@ -158,6 +155,14 @@ def main(argv: list[str] | None = None) -> int:
     body = [asdict(r) for r in merged]
     unchanged = prev_payload.get("restaurants") == body
     keep = prev_payload.get("generatedAt") if unchanged else None
+
+    # The page groups by location, so a restaurant carrying one we do not
+    # know would simply not be drawn. That has happened; never silently again.
+    known = {loc["id"] for loc in LOCATIONS}
+    orphans = [r.id for r in merged if r.location not in known]
+    if orphans:
+        print(f"  !! no valid location, would be invisible on the page: {orphans}",
+              file=sys.stderr)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     payload = dump(merged, OUT, generated_at=keep, locations=LOCATIONS)
