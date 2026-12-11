@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T21:07:34+02:00",
+ "generatedAt": "2026-12-11T13:30:12+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -108,8 +108,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -118,12 +118,12 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Alku-jälkkäri HooKoo-Blöö eli juustoisen kermainen uunimakkara G, L",
-      "Paahdettua broilerin poikaa karamelli kastikkeessa & paprikariisi G, L",
-      "Piukalla kinkulla & herkkusienellä kruunattua kermaista pastaa L",
+      "Tampereen Lihajalosteen nakit pekonilla & paistetulla sipulilla G, L",
+      "Grillattua broilerin paistileikettä MarryMeOrYou- kastikkeessa G, L",
+      "Viidakon Jyräyksen siirappiset kaalikääryleet & puolukkahillo G, L",
       "Lihapullat kastikkeessa & perunamuusi G, L",
-      "Paahdetut punajuurilohkot tuoreella timjamilla G, L",
-      "Juustoinen savuporokeitto nokareella smetanaa G, L"
+      "Hunajaisen rouskuttajan rakuunauuniporkkanat G, M",
+      "Kermainen lohikeitto nokareella voita G, L"
      ]
     },
     {
@@ -131,12 +131,12 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Pitaleipää & kanakebabbia, tomaattikastiketta, valkosipulijogurttia yms.",
-      "Grillattua porsaan kylkee tummassa BBQ-kastikkeessa & kermaiset perunat G, L",
+      "Tampereen Lihajalosteen makkarasta oikee kunnon makkarakastiketta G, L",
+      "Hot Honey- marinoidut & grillatut broilerin vartaat & paistettu riisi G, L",
       "Köökin omavalintainen pizza L",
       "Lihapullat kastikkeessa & perunamuusi G, L",
-      "Höyrytettyä parsakaalia sormisuolalla G, M",
-      "Perus nakkikeitto G, M"
+      "Mitään sanomattomat ”Kauden kasvikset” G, M",
+      "Peräsmiehen pinaattikeitto & keitetty kananmuna G, L"
      ]
     },
     {
@@ -144,12 +144,12 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Grillimaustettua & grillattua grillilohta & tartardippi G, L",
-      "Broilerin paahdetut sisäfileet Teriyakikastikkeessa & paistettu riisi G, L",
+      "Tampereen Lihajalosteen juhlamakkarapihvit kaikilla mausteilla & höysteillä G, L",
+      "Jouluisen sorsastajan paremmin käristettyä riistakäristystä & puolukkahillo G, L",
       "Köökinkin omavalintainen pizza L",
       "Lihapullat kastikkeessa & perunamuusi G, L",
-      "Tuoretta paprikaa & kesäkurpitsaa & herkkusientä paistettuna G, M",
-      "Jauhelihallinen gulassikeitto G, M"
+      "PerusBataattia monellakin maulla G, M",
+      "Mausteinen kanakookoskeitto G, L"
      ]
     },
     {
@@ -157,12 +157,11 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Grillattua possua & sikaa Paholaisen-kastikkeessa & kermaiset perunat G, L",
-      "Broilerin rapsakkaa Cordon Bleuuuu & mangocurrydippinen L",
+      "Tampereen Lihajalosteen kebabbia & tomaattikastiketta & valkosipulijogurttia G, L",
+      "Paremman peltipannun paistettu broilerin leike & currymajo + kermaperunat L",
       "Lihapullat kastikkeessa & perunamuusi G, L",
-      "Höyrytettyä kukkakaalia & herneitä keventäjän suolalla G, M",
-      "Hernekeitto G, M (saa kasvis)",
-      "Oman leipurin pannukakku & marjahillo L, saa glut."
+      "Vihreää papua & kukkakaalia marinoituna G, M",
+      "Hernerokkaa G, M (saa kasvis) ja pannari L, saa glut."
      ]
     },
     {
@@ -170,12 +169,12 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Paremman pannun porsaan paistettu & paneroitu leike + BBQ-dippi L",
-      "Töttöröö & Tiinan tortilla buffaa jauhelihalla & kanalla + muut höysteet L",
-      "Broilerin siivet a´la Siipiweikkojen soossi & ranskikset G, M",
+      "Tampereen Lihajalosteen nakkillinen makkaraMayhem! G, L",
+      "Löysäsemmällä kädellä nuijjittua porsaan paneroitua leikettä & kurkkumajoneesi L",
       "Lihapullat kastikkeessa & perunamuusi G, L",
-      "Ainakin suolalla marinoidut pölkkypäiden juurespölkyt keittiön tapaan G, L",
-      "Täyteläisen tuhti tomaattikeitto G, L"
+      "Broilerin siivet, Siipiweikkojen soosit, ranut ja auradippi G, L",
+      "Pestolla & parmesaanilla kuorrutettuja grillitomaatteja G, L",
+      "Kermainen & samettinen juuressosekeitto nokareella smetanaa G, L"
      ]
     }
    ]
@@ -323,7 +322,7 @@
       "Runsas jouluinen salaattipöytä",
       "Joulukinkkua ja sinappikastiketta L, G, MU",
       "Smetanakuorrutettua uunilohta L, G, MU",
-      "Lanttulaatikkoa L, G, MU",
+      "Lanttulaatikkoa M, G, MU",
       "Imellettyä perunalaatikkoa L, MU",
       "Porkkanalaatikkoa L, G, MU",
       "Keitettyjä tilliperunoita M, G, MU"
@@ -476,8 +475,8 @@
    "location": "juhanilantie",
    "area": "Vantaa",
    "hours": "ma-pe",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -546,9 +545,9 @@
       "Rapeaksi paneroitu porsaanleike (L), kapris-maustevoi (L), yrttiperunat (M, G)",
       "Chicken Korma broilerin sisäfileestä (L, G), basmatiriisi",
       "Äyriäispizza jalapeenolla ja punasipulilla (L)",
+      "Texmex-jolotufu, kirsikkatomaatti- ja kolmen pavun pata (VE, G)",
       "Paahdetut tuoreet kasvikset (M, G, VE)",
-      "Piparijuustokakku(L)",
-      "L = Laktoositon, VL = Vähälaktoosinen, G =Gluteeniton, M =Maidoton,VE=Vegaaninen, VS = Sisältää valkosipulia. Runsas lounasbuffet 13,50 €, Salaatti & keitto lounas hintaan"
+      "Piparijuustokakku(L)"
      ]
     }
    ]
@@ -965,7 +964,8 @@
       "Paahdettua Korian palvilihan Aurajuustomakkaraa",
       "Paahdettua vuohenjuustoa, hunajaa ja saksanpähkinää yleisön pyynnöstä",
       "Paahdetut tuoreet kasvikset ja jasminriisiä",
-      "Minttu-suklaapehmistä"
+      "Minttu-suklaapehmistä",
+      "Kana Ceasaria"
      ]
     }
    ]
