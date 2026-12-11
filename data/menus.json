@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:30:12+02:00",
+ "generatedAt": "2026-12-11T17:57:02+02:00",
  "weekStart": "2026-12-07",
  "locations": [
   {
@@ -339,61 +339,61 @@
    "hours": "ma-pe",
    "status": "ok",
    "error": null,
-   "week": "2026-12-07",
+   "week": "2026-12-14",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-07",
+     "date": "2026-12-14",
      "items": [
-      "Jauhelihamureketta paholaisen kastikkeessa L, G",
-      "Tomaatti-mozzarellakalaa & remoulade-kastiketta L",
-      "Paistettuja makkarapihvejä L, G",
+      "Broilerin paistileikkeitä red curry -kastikkeessa L, G",
+      "Rapeaa kalaa & hollandaisekastiketta L",
+      "Tapolan mustaamakkaraa & puolukkahilloa L",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-08",
+     "date": "2026-12-15",
      "items": [
-      "Possun uunikasleria paistikastikkeessa L, G",
-      "Kanakebabia & valkosipulijogurttikastiketta L, G",
-      "Välimeren kinkku-salamipastaa L",
+      "Korealaista karamellipossua & riisiä L, G",
+      "Koskenlaskijan savupekoni-kanakiusausta L, G",
+      "Uuniratatouille-vuokaa L, G",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-09",
+     "date": "2026-12-16",
      "items": [
-      "Pekoninakkeja & kermaperunoita L, G",
-      "Kievin kanaa & sitrus-yrttidippiä L",
-      "Kermaista palapaistia L, G",
+      "Sveitsinleikkeitä kalkkunasta & piparjuuri-kermaviilidippiä",
+      "Cheddargratinoitua tex mex -pastavuokaa L",
+      "Bratwurst-makkarapannua L, G",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "items": [
-      "Nyhtöpossua BBQ-colakastikkeessa G, M",
-      "Kanafilettä kolmen pippurin kastikkeessa L, G & riisiä",
-      "Juustoista riistakiusausta L, G",
-      "Pannukakkua hillolla ja kermavaahdolla & kahvi"
+      "Perinteinen joululounas",
+      "Kello 10:00 – 15:00",
+      "Hinta 16 euroa",
+      "Etuja ei sovelleta."
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-11",
+     "date": "2026-12-18",
      "items": [
-      "Metsästäjän possunleikkeitä L (glut. pyytämällä)",
-      "Aura-punajuurivuokaa L, G",
-      "Broilerin siipiä Texas Pete Hot -kastikkeessa L, G",
+      "Mureaa hot honey -possun grillikylkeä G, M",
+      "Crispy chicken & savupaprikadippiä L",
+      "Jauheliha- & chorizopyöryköitä L, G",
       "Jälkiruoka & kahvi"
      ]
     }
@@ -884,8 +884,8 @@
    "hours": "ma-pe 10:30-14:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-07",
-   "image": "https://cdn.prod.website-files.com/6a5757dd1c62f83f7a16d6c2/6b12ba1ce102c47620f2e482_vko%2050%20fajo%20ig.png",
+   "week": "2026-12-14",
+   "image": "https://cdn.prod.website-files.com/6a5757dd1c62f83f7a16d6c2/6b1bf127a40e2bbf5397d138_vko%2051%20fajo%20ig.png",
    "days": []
   },
   {
