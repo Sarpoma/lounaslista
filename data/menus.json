@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T20:57:20+02:00",
+ "generatedAt": "2026-12-14T02:36:53+02:00",
  "weekStart": "2026-12-14",
  "locations": [
   {
@@ -21,82 +21,74 @@
    "hours": "ma-pe 10:30-13:30",
    "status": "ok",
    "error": null,
-   "week": "2026-12-07",
+   "week": "2026-12-14",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-07",
+     "date": "2026-12-14",
      "items": [
-      "Mausteista romescokanaa L, G (sis mantelia)",
-      "Juustolla kuorrutettua uunimakkaraa L, G",
-      "Tuorejuustolla täytetyt pinaattiset kasvispihvit L sekä fetatsatsikia L",
-      "Perunamuusia L, G, MU",
-      "Kurkumariisiä V, G",
-      "Glaseerattua porkkanaa V, G",
+      "Pollo limonello – Sitruunaista kanan sisäfilettä L, G, MU",
+      "Lihapullia italialaisittain L, G",
+      "Kasvispihvejä L, G ja mango-chilidippiä M, G",
+      "Pestopastaa M",
+      "Yrttiriisiä V, G",
+      "Satokauden kasviksia V, G",
       "Piparkakkua"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-08",
+     "date": "2026-12-15",
      "items": [
-      "Kanaa cheddar-jalapenokastikkeessa L, G, MU",
-      "Jauheliha bolognesekastiketta M, G sekä parmesanraastetta VL (pomodo, tom.murska,vs)",
-      "Kikherne-kasvisgratiinia L, G",
+      "Kirjolohipoyöryköitä L, G sekä sitruunaista ruohosipulidippiä L",
+      "Buffalokanaa sinihomejuustolla L, G, MU",
+      "Tofua ja kasviksia sweet & sour V, G",
+      "Maalaisperunamuusia – vuolukermalla höystettynä L, G",
       "Riisiä V, G",
-      "Spagettia M",
-      "Paahdettuja kasviksia V, G",
-      "Persikka-vaniljarahkaa L, G, MU"
+      "Paahdettua parsakaalia V, G",
+      "Tiramisua L"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-09",
+     "date": "2026-12-16",
      "items": [
-      "LINNAKALLION JOULULOUNAS 15,00 €",
-      "(Hinta ei ole yhdistettävissä muihin alennuksiin tai tarjouksiin)",
-      "Viherversosalaattia, persimonia ja viikunaa V, G",
-      "Fenkoli-appelsiinisalaattia V, G",
-      "Paahdettua porkkanaa, leipäjuustoa ja granaattiomenaa L, G",
-      "Waldorfinsalaattia (sis. pähkinää) L, G",
-      "Rosollia ja punajuurikermaa L, G",
-      "Keitettyä kananmunaa M, G",
-      "Timjamilla maustettua metsäsienisalaattia L, G",
-      "Savulohimoussea L, G sekä Linkosuon ruissipsejä",
-      "Rapuskagenia M, G ja Linkosuon perunalimppua L",
-      "Perunalaatikkoa L"
+      "Paahdettua kanaa ja kasviksia yrttituorejuustokastikkeessa L, G, MU",
+      "Bellmanin pannua – sinappisen kermaista pyttipannua L, G",
+      "Kikherne-kukkakaalicurryä V, G",
+      "Sitruunariisiä V, G",
+      "Hunajaporkkanaa M, G, MU",
+      "Piparkakkua"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "items": [
-      "Pinaatilla ja fetajuustolla täytettyä paneroitua kalaa L ja ruohosipulikermaviiliä L",
-      "Cherry BBQ possua M, G, MU",
-      "Pinaatti-ricotta täytteisiä canneloneja ja parmesankermaa",
-      "Paahdettua perunaa V, G",
-      "Kermaperunaa L, G, MU",
-      "Hunajaglaseerattuja talvijuureksia M, G, MU",
-      "Jälkiruokakeksiä"
+      "Lohi-kesäkurpitsa pappardellepastaa L",
+      "Paholaisen kanaa vuohenjuustolla VL, G, MU",
+      "Pinaatti-ricotta cannelloneja ja parmesankermaa",
+      "Villiriisiä V, G sekä paahdettua perunaa V, G",
+      "Kauden kasviksia paahdettuna V, G",
+      "Pannukakkua ja hilloa L"
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-11",
+     "date": "2026-12-18",
      "items": [
-      "Pitkään haudutettua possun niskaa pippurikermakastikkeessa L, G, MU",
-      "Paneroitua kananpojan rintafilettä M, G, MU sekä chilimajoneesia M, G",
-      "Marokon tofua V, G",
-      "Villiriisiä V, G",
-      "Perunamuusia L, G, MU",
-      "Satokauden kasviksia V, G",
-      "Piparkakkua"
+      "BBQ glaseerattuja kanan koipinuijia M, G, MU",
+      "Kinkku-herkkusienipitsaa ja marinoitua punasipulia L",
+      "Vuohenjuustopitsaa sekä puolikuivattua tomaattia ja hot honeytä VL",
+      "Riisiä V, G",
+      "Yrttipaahdettuja juureksia V, G",
+      "Pirparkakkua"
      ]
     }
    ]
@@ -647,19 +639,19 @@
    "hours": "ma-pe 10:30-13:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-07",
+   "week": "2026-12-14",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-07",
+     "date": "2026-12-14",
      "items": []
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-08",
+     "date": "2026-12-15",
      "items": [
       "Bearnaise-kanaa",
       "Paistettuja muikkuja",
@@ -674,7 +666,7 @@
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-09",
+     "date": "2026-12-16",
      "items": [
       "Cheddar-uunimakkaraa",
       "Itte tehtyjä lohimurekepihvejä",
@@ -690,7 +682,7 @@
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "items": [
       "Joulukinkkua",
       "Joulukalkkunaa",
@@ -707,7 +699,7 @@
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-11",
+     "date": "2026-12-18",
      "items": [
       "Itte tehtyjä porsaanleikkeitä",
       "Cheddar-kuorrutettua kanaa",
@@ -832,12 +824,12 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Butter Chickeniä ala Fuudii",
-      "Nakki-Makkaraperunat ja Parmesan Aiolia",
-      "Pasta Carbonaara",
-      "Balsamico Paahdettua Parsakaali ja Hunaja paahdettua vuohenjuustoa",
+      "Paahdettua kirjolohta BBQ",
+      "Cornflakes paneroitua kanaa ja Mango-habanero dippi",
+      "Kinkkukiusaus",
+      "Punajuuri aurajuusto vuoka",
       "Paahdetut tuoreet kasvikset",
-      "Jasmin Riisiä"
+      "Jasmin riisiä"
      ]
     },
     {
@@ -845,13 +837,13 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Riistakäristystä ala Finnbeef",
-      "Paahdettua tuoretta lohta ja tillipestoa",
-      "Broilerkiusausta",
-      "Fuudiin parempaa saaristolaislimppua ja graavilohitartaria",
-      "Kukkakaaligratiinia",
-      "Muussia",
-      "Persikka-rahkapiirakkaa"
+      "Makkara Hampurilainen ,shiraza majoneesia",
+      "Lihapullat Jallukerma kastikkeessa",
+      "Kanan rintaa \"limocello\"",
+      "Gratinoitua Kukkakaalia ,Tofua ja maapähkinää",
+      "Paahdetut tuoreet kasvikset",
+      "Peruna muusia",
+      "Jouluinen Piparkakku Tiramisu"
      ]
     },
     {
@@ -859,12 +851,7 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Pesto-kerma kanaa rintafileestä.",
-      "Jauheliha Bolognesea ja parmesan juustoa",
-      "Pepperoni-ranch-juusto sandwich",
-      "Uuniperunaa ja palvikinkku-feta täyte.",
-      "Paahdetut tuoreet kasvikset",
-      "Spagettia"
+      "Ei lounastarjoilua."
      ]
     },
     {
@@ -872,13 +859,7 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Savulohta ja Holladaisekastiketta",
-      "Kanan rintaa ja Cajun kastiketta",
-      "Jauheliha burrito vuoka",
-      "Papu-kasvis höystö.",
-      "Paahdetut tuoreet kasvikset",
-      "Jasmin Riisiä",
-      "Pannukakkua , kermavaahtoa ja kotihilloa"
+      "Ei lounastarjoilua."
      ]
     },
     {
@@ -886,13 +867,7 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Porsaan leikkeet ja Ranchdippi",
-      "Kanakyros, pitaleipää ja talon tsatsikia",
-      "Paahdettua Korian palvilihan Aurajuustomakkaraa",
-      "Paahdettua vuohenjuustoa, hunajaa ja saksanpähkinää yleisön pyynnöstä",
-      "Paahdetut tuoreet kasvikset ja jasminriisiä",
-      "Minttu-suklaapehmistä",
-      "Kana Ceasaria"
+      "Ei lounastarjoilua."
      ]
     }
    ]
