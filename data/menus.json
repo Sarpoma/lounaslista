@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T06:55:37+02:00",
+ "generatedAt": "2026-12-14T11:56:47+02:00",
  "weekStart": "2026-12-14",
  "locations": [
   {
@@ -100,8 +100,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -113,7 +113,7 @@
       "Tampereen Lihajalosteen nakit pekonilla & paistetulla sipulilla G, L",
       "Grillattua broilerin paistileikettä MarryMeOrYou- kastikkeessa G, L",
       "Viidakon Jyräyksen siirappiset kaalikääryleet & puolukkahillo G, L",
-      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Lihapullat kastikkeessa G, L",
       "Hunajaisen rouskuttajan rakuunauuniporkkanat G, M",
       "Kermainen lohikeitto nokareella voita G, L"
      ]
@@ -126,7 +126,7 @@
       "Tampereen Lihajalosteen makkarasta oikee kunnon makkarakastiketta G, L",
       "Hot Honey- marinoidut & grillatut broilerin vartaat & paistettu riisi G, L",
       "Köökin omavalintainen pizza L",
-      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Lihapullat kastikkeessa G, L",
       "Mitään sanomattomat ”Kauden kasvikset” G, M",
       "Peräsmiehen pinaattikeitto & keitetty kananmuna G, L"
      ]
@@ -139,7 +139,7 @@
       "Tampereen Lihajalosteen juhlamakkarapihvit kaikilla mausteilla & höysteillä G, L",
       "Jouluisen sorsastajan paremmin käristettyä riistakäristystä & puolukkahillo G, L",
       "Köökinkin omavalintainen pizza L",
-      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Lihapullat kastikkeessa G, L",
       "PerusBataattia monellakin maulla G, M",
       "Mausteinen kanakookoskeitto G, L"
      ]
@@ -151,7 +151,7 @@
      "items": [
       "Tampereen Lihajalosteen kebabbia & tomaattikastiketta & valkosipulijogurttia G, L",
       "Paremman peltipannun paistettu broilerin leike & currymajo + kermaperunat L",
-      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Lihapullat kastikkeessa G, L",
       "Vihreää papua & kukkakaalia marinoituna G, M",
       "Hernerokkaa G, M (saa kasvis) ja pannari L, saa glut."
      ]
@@ -163,7 +163,7 @@
      "items": [
       "Tampereen Lihajalosteen nakkillinen makkaraMayhem! G, L",
       "Löysäsemmällä kädellä nuijjittua porsaan paneroitua leikettä & kurkkumajoneesi L",
-      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Lihapullat kastikkeessa G, L",
       "Broilerin siivet, Siipiweikkojen soosit, ranut ja auradippi G, L",
       "Pestolla & parmesaanilla kuorrutettuja grillitomaatteja G, L",
       "Kermainen & samettinen juuressosekeitto nokareella smetanaa G, L"
@@ -188,9 +188,10 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Meheviä pannupihvejä kermaisessa viherpippurikastikkeessa L, Libanonilainen kana M, G, KM",
-      "Paahdettua rosmariiniperunoita M, G, Veg",
-      "Kurkumalla maustettu riisi M, G, Veg"
+      "Rapeaa kanaa vG, M 12,50 €",
+      "Italialaisia lihapullia G, KM, L12,50 €",
+      "Yrtti-paahdetut perunat G, KM, Veg",
+      "Riisi M, G, Veg"
      ]
     },
     {
@@ -198,10 +199,11 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Paprika-salamipasta ja Rummon penne KM, L",
-      "Aromaattista butter chicken L, G, KM",
-      "Riisiä M, G, Veg",
-      "Kermainen lohikeitto L, G, KM ja ruisleipää M"
+      "Perinteinen Bolognesekastiketta ja tuoretta basilikaa G, KM, KM, L12,50 €",
+      "Broileri gyros G, L ja Minttujogurtti G, KM, L",
+      "Yrttiriisiä M, G, Veg",
+      "Rummon pasta M, Veg",
+      "Kermainen lohikeitto L, G, KM ja ruisleipää M 9,40 €"
      ]
     },
     {
@@ -209,16 +211,10 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Joululounas 19,90€",
-      "Vihersinfonia -vihersalaattia, varsiselleriä, viinirypäleitä ja fetajuustoa G, M, Veg",
-      "Kuohkean kermaista metsäsieniomenasalaattia G, L",
-      "Ninan keittiön savulohta ja kirpeän raikasta fenkolisalaatti G, KM, M",
-      "Sillikaviaaria G, L",
-      "Pikkelöityjä sesongin kasviksia – herneitä, punasipulia ja porkkanaa G, M, Veg",
-      "Paahdettua kurpitsa-perunasalaattia ja yrttivinaigrettea G, M, Veg",
-      "Rosollia paahdetuista juureksista ja punajuurismetanaa G, L",
-      "Talon hapanjuurileipää, saaristolaisleipää, suolattua voita L",
-      "Joulukinkkua G, M Makea joulusinappia G, KM, M"
+      "Talon jauhelihamureke sinappi-kermakastikkeessa G",
+      "Rapea kalaleike ja tilli majoneesi L, G, KM 12,50 €",
+      "Perunamuusi G, KM, L",
+      "Keittyä peruna M, G, Veg"
      ]
     },
     {
@@ -226,10 +222,10 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Juustoinen jauhelihakiusaus G, KM, L",
-      "Murea seesamikanaa ja kirpeää jogurttikastiketta G, KM, L",
-      "Chili riisi M, G, Veg",
-      "Perinteistä hernekeittoa, kuutioitua sipulia ja sinappia M, G, KM",
+      "Broileria kevätsipulikastikkeessa G, KM, L",
+      "Ylikypsää viskipossua G 12,50 €",
+      "Paistettua peruna M, G, Veg",
+      "Perinteistä hernekeittoa, kuutioitua sipulia ja sinappia M, G, KM 9,40 €",
       "Pannukakkua L, hilloa M, G, Veg. ja kermavaahtoa L, G, KM"
      ]
     },
@@ -238,8 +234,8 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Possupyörykät ja sipulipunaviini kastiketta M, G",
-      "Hot Honey BBQ-kananpoikaa G, KM, M",
+      "Porsaan BBQ ribsit G, KM, L 12,50 €",
+      "Paahdettua broileriaja bearnaisekastike G, L 12,50 €",
       "Paistettua riisi M, G, Lohkoperunat M, G, KM"
      ]
     }
@@ -262,11 +258,10 @@
      "label": "Maanantai",
      "date": "2026-12-14",
      "items": [
-      "Possunleike M,MU",
-      "Kermainen BBQ-kastike G",
-      "Broileri Sienikastikkeella L,G,MU",
+      "Ylikypsäpossu & kolmen pippurin kastike L,G,MU",
+      "Tomaatti-feta broileri L,G, MU",
       "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
-      "Päivän kasvisruoka keittiöstä: soijapihvi & sienikastike L,G,MU"
+      "Päivän kasvisruoka keittiöstä: Kasviskroketit VE, G & Tomaatti-feeta kastike L, G, MU"
      ]
     },
     {
@@ -274,11 +269,11 @@
      "label": "Tiistai",
      "date": "2026-12-15",
      "items": [
-      "Rapea cornflakes-paneroitu kanan sisäfilee M, MU",
-      "Mango-currymajoneesi",
-      "Pannupihvit viherpippurikastikkeella",
-      "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
-      "Päivän kasvisruoka keittiöstä: Kukkakaaliwingsit ja Mango-currymajoneesi L,G"
+      "Fish & Chips (Rapea kalaleike) & (ranskalaiset M,G, MU)",
+      "Remoulade L, G",
+      "Savuporokiusaus L, G, MU",
+      "Lihapyörykät pippurikermakastike ja muusi L, G, MU",
+      "Päivän kasvisruoka keittiöstä: kasviskiusaus L, MU"
      ]
     },
     {
@@ -286,10 +281,10 @@
      "label": "Keskiviikko",
      "date": "2026-12-16",
      "items": [
-      "Kermainen pyttipannu L, G, MU",
-      "Paholaisen broileri vuohenjuustolla L, G, MU",
-      "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
-      "Päivän kasvisruoka: Paholaisen soijapalat vuohenjuustolla L, G, MU"
+      "Kebab kastikkeessa L, G, MU",
+      "Kana-Pekoni Pasta L, MU",
+      "Lihapyörykät pippurikermakastike ja muusi L, G, MU",
+      "Päivän kasvisruoka keittiöstä: Vebab kastikkeessa L, G, MU"
      ]
     },
     {
@@ -297,13 +292,12 @@
      "label": "Torstai",
      "date": "2026-12-17",
      "items": [
-      "Kermassa haudutetut kaalikääryleet ja puolukkahillo L,G,MU",
-      "Teriyaki kanavartaat M,MU",
-      "Gluteeniton saatavilla keittiöltä",
-      "Lihapyörykät, pippurikermakastike ja muusi L,G,MU",
+      "Sweet & Sour kana M, G, MU",
+      "Makkarapannu M, MU",
+      "Lihapyörykät pippurikermakastike ja muusi L, G, MU",
+      "Pannukakku ja Hillo L",
       "Hernekeitto M, G, MU",
-      "Päivän kasvisruoka keittiöstä: Kermassa haudutetut kasviskaalikääryleet L,G",
-      "Talon Mustikka piirakka L"
+      "Päivän kasvisruoka keittiöstä: Sweet & Sour tofu L, G, MU"
      ]
     },
     {
@@ -311,13 +305,12 @@
      "label": "Perjantai",
      "date": "2026-12-18",
      "items": [
-      "Runsas jouluinen salaattipöytä",
-      "Joulukinkkua ja sinappikastiketta L, G, MU",
-      "Smetanakuorrutettua uunilohta L, G, MU",
-      "Lanttulaatikkoa M, G, MU",
-      "Imellettyä perunalaatikkoa L, MU",
-      "Porkkanalaatikkoa L, G, MU",
-      "Keitettyjä tilliperunoita M, G, MU"
+      "Ylikypsää Porsaan ribsit ja savu-BBQ kastike L, G, MU",
+      "Ranskalaisia ja aioli",
+      "Broileri & cheddar-jalapenokastike G, MU",
+      "Lihapullat pippurikermakastike ja muusi L, G, MU",
+      "Päivittäin vaihtuva jälkiruoka",
+      "Päivän kasvisannos keittiöstä: Pulled chunks ja savu-BBQ kastike L, G, MU"
      ]
     }
    ]
@@ -480,7 +473,9 @@
       "Keskitulisesti valmistettu ratatouille leipäjuustolla ja fetajuustolla (L, G)",
       "Tuore kasvispaistos (M, G, VE)",
       "Mansikkarahka (L)",
-      "Kuinka viihdyt vieraanamme? Kerro mielipiteesi jättämällä arvostelu Googlessa."
+      "Tuesday 15.12",
+      "Porkkana-inkiväärisosekeitto (L, G)",
+      "Tuore Uunilohta béarnaisekastikkeella (L, G)Tillipaahdetut perunat (L,G)"
      ]
     }
    ]
@@ -573,10 +568,10 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Jauhelihapullat Kermakastikkeessa ( L G )",
-      "Marinoitu uunikala ( L G M )",
-      "Kana-pepperoni pizzaa ( L )",
-      "Tähtitortut ( L )",
+      "Kermainen Savulohi-katkarapupasta ( L G )",
+      "Seesamkanaa ( L G M )",
+      "Grillipihvi & Maustevoi & Chilimajoneesi ( L G )",
+      "Luumu-omenakiisseli & Kermavaahto ( L G )",
       "Päivän kasvis"
      ]
     },
@@ -585,10 +580,10 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Uunipossunfile Sinappikermakastikkeessa ( L G )",
-      "Thai currykana ( L G )",
-      "Mexicon pikajuna ( L G )",
-      "Luumurahka ( L G )",
+      "Fricadelli-bratvursti-fetapannu ( L G )",
+      "Oysterinautaa ( L M )",
+      "Cornflakes paneroitu kananrinta & Ananasdippi ( L G )",
+      "Kinuski-puolukkarahka ( L G )",
       "Päivän kasvis"
      ]
     },
@@ -597,11 +592,10 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Joululounas",
-      "Imelletty perunalaatikko, Porkkana laatikko, Lanttulaatikko",
-      "Joulukinkkua, Karjalanpaisti",
-      "Savulohi, joulusilli",
-      "Rosolli, metsäsienisalaatti"
+      "Kermainen jauhelihakastike ( L G )",
+      "Rapea kalaleike & Tartar",
+      "Kanan rintaa Konjakkikermakastikkeella ( L G )",
+      "Tähtitorttu ( L )"
      ]
     },
     {
@@ -609,10 +603,10 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Jauhelihalasagnette ( L )",
-      "Siskonmakkarakastike ( L G )",
-      "Kanan rintafile pippurijuustokastikkeella ( L G )",
-      "Pannari, Marjahillo & Kermavaahto ( L )",
+      "Paholaisenkanaa ( L G M )",
+      "Höyrynakit ( L G M )",
+      "Porsaanleike ( L M )",
+      "Vadelma-valkosuklaamousse (VL) ( G )",
       "Päivän kasvis"
      ]
     },
@@ -621,11 +615,10 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Nakki-perunasoselaatikko ( L G )",
-      "Chili-valkosipulikanaa ( L G )",
-      "Porsaanleike (L,M) Ananas & Chilimajoneesi ( L G M )",
-      "Talon munkit ( L M )",
-      "Päivän kasvis"
+      "Henkilökunta lomailee ja lataa akut",
+      "Rauhaisaa joulunaikaa",
+      "Kiitos kuluneesta vuodesta",
+      "Nähdään jälleen 11.1.2027"
      ]
     }
    ]
@@ -724,72 +717,71 @@
    "hours": "ma-pe 10:00-16:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-07",
+   "week": "2026-12-14",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-07",
+     "date": "2026-12-14",
      "items": [
-      "Tomaatti-mozzarellakeitto (G, L)",
-      "Härän palapaisti punaviinikastikkeessa (G, M)",
-      "Yrteillä maustettu broileri ja tuorejuustokastike (G, L)",
-      "Savulohipasta (L)",
-      "Kreikkalainen fetamunakas (G, L",
-      "Talon täytekakku (L)"
+      "Vegaaninen kasviskeitto (G, M)",
+      "Lindströmin pannupihvi ja ruskeakastike (G, L)",
+      "Aurajuustobroileri (G, L)",
+      "Spagetti carbonara (L)",
+      "Nuudeliwokki (G, VEG)",
+      "Porkkanakakku (L)"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-08",
+     "date": "2026-12-15",
      "items": [
-      "Kalakeitto (G, L)",
-      "Mummon lihapullat ruskeakastikkeessa (G, L)",
-      "Metsästäjänbroileri (G, L)",
-      "Pepperonipasta (L)",
-      "Paahdetut uunikasvikset, falafelit ja tomaatti-jogurttikastike (VEG)",
-      "Hunajakakku (L)"
+      "Kanakeitto (G, L)",
+      "Naudan paahtopaisti rosépippurikastikkeessa (G, L)",
+      "Havaijinbroileri curry-ananaskastikkeessa (G, L)",
+      "Pasta Bolognese ja parmesaanijuusto (L)",
+      "Välimerelliset täytetyt paprikat (G, L)",
+      "Omena-kanelirahka ja joulutortut (G, L)"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-09",
+     "date": "2026-12-16",
      "items": [
-      "Porkkanakeitto (G, L)",
-      "Karjalanpaisti (G, M)",
-      "Uunibroileri kerma-pippurikastikkeessa (G, L)",
-      "Pasta Bolognese parmesaanijuustolla (naudanlihaa) (L)",
-      "Kasvisratatouille (G, L)",
-      "Omenarahka ja vadelmamunkit (L)"
+      "LA MARIAN JOULUBUFFET",
+      "JOULUINEN SALAATTIBUFFET",
+      "JOULUPÖYDÄN ALKUPALAT",
+      "LÄMPIMÄT JOULURUOAT",
+      "JOULUISET JÄLKIRUOAT"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-10",
+     "date": "2026-12-17",
      "items": [
-      "Hernekeitto (G, VEG)",
-      "Paneroitu puna-ahven ja kermaviilikastike (L)",
-      "Mozzarella-basilikabroileri (G, L)",
-      "Lasagne (naudanlihaa) (L)",
-      "Höyrytetyt kasvikset (G, M)",
-      "Pannukakku, kermavaahto ja hillo (L)"
+      "Hernekeitto (G, L)",
+      "Naudan chateaubriand ja herkkusienikastike (G, L)",
+      "Fish & chips ja tartarkastike (L)",
+      "Kanapasta (L)",
+      "Kasvismoussaka (G, L)",
+      "Pannukakku, hillo ja kermavaahto (L)"
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-11",
+     "date": "2026-12-18",
      "items": [
-      "Aurajuustokeitto (G, L)",
-      "Härkästroganoff (G, L)",
-      "Butter chicken (G, L)",
-      "Ruis-silakkapihvit ja tartarkastike (G, L)",
-      "Kasviswokki (G, L)",
-      "Mokkapala (L)"
+      "Kermainen lohikeitto (G, L)",
+      "Naudanlihamureke kerma-pippurikastikkeessa (G, L)",
+      "Broilerifajitakset, tacokastike ja tortillaletut (G, L)",
+      "Naudanlihalasagne (L)",
+      "Kasvisratatouille (G, L)",
+      "Suklaakakku ja vaniljakastike (G, L)"
      ]
     }
    ]
@@ -851,7 +843,12 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Ei lounastarjoilua."
+      "Kermamarinoitua porsaanfilettä",
+      "Paahdettua lohta",
+      "Rekkamiehen Pelti Lihapiirakkaa cheddarjuustolla",
+      "Muussia",
+      "Paahdetut tuoreet kasvikset",
+      "Jasmin Riisiä"
      ]
     },
     {
@@ -859,7 +856,13 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Ei lounastarjoilua."
+      "Fuudiin PIKKUJOULUT",
+      "BBQ kananrintaa.",
+      "Lihapiirakkaa kurkkusalaatti majoneesilla",
+      "Höyrynakkia",
+      "Fritattua jalopenoa",
+      "Ranskalaiset ja aurajuusto dippiä",
+      "Pannukakkua , kermavaahtoa ja kotihilloa"
      ]
     },
     {
@@ -867,7 +870,13 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Ei lounastarjoilua."
+      "Porsaan Grilli pihvi ja American sour dippi",
+      "\"Supreme De lux \"Kana nacho pelti",
+      "Pippurihärkä ruukku",
+      "Ranskalaiset",
+      "Jasmin Riisiä",
+      "Paahdetut tuoreet kasvikset",
+      "Mango jougurtti pehmis"
      ]
     }
    ]
