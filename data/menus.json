@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:42:36+02:00",
+ "generatedAt": "2026-12-18T03:21:47+02:00",
  "weekStart": "2026-12-14",
  "locations": [
   {
@@ -558,8 +558,8 @@
    "location": "juhanilantie",
    "area": "Vantaa",
    "hours": "ma-pe",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
