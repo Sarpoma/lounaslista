@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T17:08:36+02:00",
- "weekStart": "2026-12-14",
+ "generatedAt": "2026-12-20T20:16:47+02:00",
+ "weekStart": "2026-12-21",
  "locations": [
   {
    "id": "linnakallio",
@@ -250,13 +250,13 @@
    "hours": "ma-pe 10:30-14:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-14",
+   "week": "2026-12-21",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "items": [
       "Ylikypsäpossu & kolmen pippurin kastike L,G,MU",
       "Tomaatti-feta broileri L,G, MU",
@@ -267,7 +267,7 @@
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "items": [
       "Fish & Chips (Rapea kalaleike) & (ranskalaiset M,G, MU)",
       "Remoulade L, G",
@@ -279,7 +279,7 @@
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "items": [
       "Kebab kastikkeessa L, G, MU",
       "Kana-Pekoni Pasta L, MU",
@@ -290,7 +290,7 @@
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "items": [
       "Sweet & Sour kana M, G, MU",
       "Makkarapannu M, MU",
@@ -303,7 +303,7 @@
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "items": [
       "Ylikypsää Porsaan ribsit ja savu-BBQ kastike L, G, MU",
       "Ranskalaisia ja aioli",
