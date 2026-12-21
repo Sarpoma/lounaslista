@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:38:51+02:00",
+ "generatedAt": "2026-12-21T13:23:12+02:00",
  "weekStart": "2026-12-21",
  "locations": [
   {
@@ -70,8 +70,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -80,12 +80,12 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Tampereen Lihajalosteen nakit pekonilla & paistetulla sipulilla G, L",
-      "Grillattua broilerin paistileikettä MarryMeOrYou- kastikkeessa G, L",
-      "Viidakon Jyräyksen siirappiset kaalikääryleet & puolukkahillo G, L",
-      "Lihapullat kastikkeessa G, L",
-      "Hunajaisen rouskuttajan rakuunauuniporkkanat G, M",
-      "Kermainen lohikeitto nokareella voita G, L"
+      "Uunimakkaraa kolmenpippurin kermaisessa kastikkeessa ja paahdetulla sipulilla G, L",
+      "Paahdettua broilerin paistileikettä tulisella mango-jalapeno glaseerauksella G, L",
+      "Pasta Carbonara ja kasa rapeeta pekonia ja parmesaania päällä L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Paahdetut maalaistyyliset porkkanat keventäjän suolalla G, M",
+      "Perinteinen jauhelihakeitto G, M"
      ]
     },
     {
@@ -93,12 +93,12 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Tampereen Lihajalosteen makkarasta oikee kunnon makkarakastiketta G, L",
-      "Hot Honey- marinoidut & grillatut broilerin vartaat & paistettu riisi G, L",
+      "Yön yli haudutettua sikamaista possua herrasmiesmäisessä CowBoy-kastikkeessa G, L",
+      "Grillatut broitsunsisäfileet tulisemman pojan TexasPete- soosissa, ristikkoperunat, auradippi G, L",
       "Köökin omavalintainen pizza L",
       "Lihapullat kastikkeessa G, L",
-      "Mitään sanomattomat ”Kauden kasvikset” G, M",
-      "Peräsmiehen pinaattikeitto & keitetty kananmuna G, L"
+      "Sweet chilillä marinoitua kukkakaalia G, M",
+      "Siskonmakkarasoppaa kirkkaassa liemessä G, M"
      ]
     },
     {
@@ -106,12 +106,14 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Tampereen Lihajalosteen juhlamakkarapihvit kaikilla mausteilla & höysteillä G, L",
-      "Jouluisen sorsastajan paremmin käristettyä riistakäristystä & puolukkahillo G, L",
-      "Köökinkin omavalintainen pizza L",
+      "HUOM! SULJEMME POIKKEUKSELLISESTI 13.00!",
+      "Paistettua & paneroitua porsaan leikettä + limevalkosipulidippi L",
+      "Herkkusuiden nachopelti jauhelihasta höysteellä salsaa, jalapenoo, smetanaa yms. L",
+      "Köökinkin mielivaltainen pizza L",
+      "Broilerin siivet SIIPIWEIKKOJEN soosseilla ja ranskikset G, L",
       "Lihapullat kastikkeessa G, L",
-      "PerusBataattia monellakin maulla G, M",
-      "Mausteinen kanakookoskeitto G, L"
+      "Voissa paahdetut maissintähkät G, L",
+      "Jaloilla murskattua samettisen pehmeää tomaattikeittoa G, L"
      ]
     },
     {
@@ -119,11 +121,8 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Tampereen Lihajalosteen kebabbia & tomaattikastiketta & valkosipulijogurttia G, L",
-      "Paremman peltipannun paistettu broilerin leike & currymajo + kermaperunat L",
-      "Lihapullat kastikkeessa G, L",
-      "Vihreää papua & kukkakaalia marinoituna G, M",
-      "Hernerokkaa G, M (saa kasvis) ja pannari L, saa glut."
+      "SULJETTU",
+      "RAUHALLISTA JOULUN AIKAA!"
      ]
     },
     {
@@ -131,12 +130,8 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Tampereen Lihajalosteen nakkillinen makkaraMayhem! G, L",
-      "Löysäsemmällä kädellä nuijjittua porsaan paneroitua leikettä & kurkkumajoneesi L",
-      "Lihapullat kastikkeessa G, L",
-      "Broilerin siivet, Siipiweikkojen soosit, ranut ja auradippi G, L",
-      "Pestolla & parmesaanilla kuorrutettuja grillitomaatteja G, L",
-      "Kermainen & samettinen juuressosekeitto nokareella smetanaa G, L"
+      "SULJETTU",
+      "RAUHALLISTA JOULUN AIKAA!"
      ]
     }
    ]
@@ -148,8 +143,8 @@
    "location": "linnakallio",
    "area": "Linnakallio / Veho",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
