@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T20:16:47+02:00",
+ "generatedAt": "2026-12-21T03:06:59+02:00",
  "weekStart": "2026-12-21",
  "locations": [
   {
@@ -21,74 +21,44 @@
    "hours": "ma-pe 10:30-13:30",
    "status": "ok",
    "error": null,
-   "week": "2026-12-14",
+   "week": "2026-12-21",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "items": [
-      "Pollo limonello – Sitruunaista kanan sisäfilettä L, G, MU",
-      "Lihapullia italialaisittain L, G",
-      "Kasvispihvejä L, G ja mango-chilidippiä M, G",
-      "Pestopastaa M",
-      "Yrttiriisiä V, G",
-      "Satokauden kasviksia V, G",
-      "Piparkakkua"
+      "Coca Colassa marinoitua karamellipossua M, G, MU",
+      "Bearnaisekanaa VL, G",
+      "Mustapapupihvejä V, G sekä hot honey-dippiä L, G",
+      "Yrttiperunaa V, G",
+      "Villiriisiä V, G",
+      "Uunissa paahdettuja tomaatteja V, G",
+      "Piparkakkurahkaa L"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "items": [
-      "Kirjolohipoyöryköitä L, G sekä sitruunaista ruohosipulidippiä L",
-      "Buffalokanaa sinihomejuustolla L, G, MU",
-      "Tofua ja kasviksia sweet & sour V, G",
-      "Maalaisperunamuusia – vuolukermalla höystettynä L, G",
+      "Marry me-kanaa – aurinkokuivattua tomaattia ja parmesaania sekä valkosipulia L, G",
+      "BBQ-pulled pork hodareita, aiolia sekä paahdettua sipulia M",
+      "Falafelpyöryköitä V, G",
       "Riisiä V, G",
-      "Paahdettua parsakaalia V, G",
-      "Tiramisua L"
+      "Kauden kasviksia V, G",
+      "Jälkiruokakeksiä"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "items": [
-      "Paahdettua kanaa ja kasviksia yrttituorejuustokastikkeessa L, G, MU",
-      "Bellmanin pannua – sinappisen kermaista pyttipannua L, G",
-      "Kikherne-kukkakaalicurryä V, G",
-      "Sitruunariisiä V, G",
-      "Hunajaporkkanaa M, G, MU",
-      "Piparkakkua"
-     ]
-    },
-    {
-     "weekday": 3,
-     "label": "Torstai",
-     "date": "2026-12-17",
-     "items": [
-      "Lohi-kesäkurpitsa pappardellepastaa L",
-      "Paholaisen kanaa vuohenjuustolla VL, G, MU",
-      "Pinaatti-ricotta cannelloneja ja parmesankermaa",
-      "Villiriisiä V, G sekä paahdettua perunaa V, G",
-      "Kauden kasviksia paahdettuna V, G",
-      "Pannukakkua ja hilloa L"
-     ]
-    },
-    {
-     "weekday": 4,
-     "label": "Perjantai",
-     "date": "2026-12-18",
-     "items": [
-      "BBQ glaseerattuja kanan koipinuijia M, G, MU",
-      "Kinkku-herkkusienipitsaa ja marinoitua punasipulia L",
-      "Vuohenjuustopitsaa sekä puolikuivattua tomaattia ja hot honeytä VL",
-      "Riisiä V, G",
-      "Yrttipaahdettuja juureksia V, G",
-      "Pirparkakkua"
+      "Olemme suljettuna 23.12.2026–6.1.2027",
+      "Hyvää joulua ja rauhallista uutta vuotta!",
+      "Avaamme jälleen torstaina 7.1.2027, lämpimästi tervetuloa!"
      ]
     }
    ]
@@ -248,8 +218,8 @@
    "location": "linnakallio",
    "area": "Jasperintie",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": "2026-12-21",
    "image": null,
    "days": [
@@ -630,19 +600,19 @@
    "hours": "ma-pe 10:30-13:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-14",
+   "week": "2026-12-21",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-14",
+     "date": "2026-12-21",
      "items": []
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-15",
+     "date": "2026-12-22",
      "items": [
       "Bratwursteja, mustamakkaraa ja prinssinakkeja",
       "Nachopelti cheddarkastikkeella",
@@ -657,19 +627,19 @@
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-16",
+     "date": "2026-12-23",
      "items": []
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-17",
+     "date": "2026-12-24",
      "items": []
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-18",
+     "date": "2026-12-25",
      "items": []
     }
    ]
@@ -782,12 +752,7 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Paahdettua kirjolohta BBQ",
-      "Cornflakes paneroitua kanaa ja Mango-habanero dippi",
-      "Kinkkukiusaus",
-      "Punajuuri aurajuusto vuoka",
-      "Paahdetut tuoreet kasvikset",
-      "Jasmin riisiä"
+      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
      ]
     },
     {
@@ -795,13 +760,7 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Makkara Hampurilainen ,shiraza majoneesia",
-      "Lihapullat Jallukerma kastikkeessa",
-      "Kanan rintaa \"limocello\"",
-      "Gratinoitua Kukkakaalia ,Tofua ja maapähkinää",
-      "Paahdetut tuoreet kasvikset",
-      "Peruna muusia",
-      "Jouluinen Piparkakku Tiramisu"
+      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
      ]
     },
     {
@@ -809,12 +768,7 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Kermamarinoitua porsaanfilettä ja Dijonsinappikastiketta",
-      "Paahdettua lohta, valkoviini-purjomuhennosta",
-      "Rekkamiehen Pelti Lihapiirakkaa ja sulatejuustoa",
-      "Muussia",
-      "Paahdetut tuoreet kasvikset",
-      "Jasmin Riisiä"
+      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
      ]
     },
     {
@@ -822,15 +776,7 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Fuudiin PIKKUJOULUT",
-      "Broilerin paistileikettä BBQ-kastikkeessa.",
-      "Lihapiirakkaa kurkkusalaatti majoneesilla",
-      "Höyrynakkia",
-      "Fritattua kreikkalaista vihreää pepperonia.",
-      "Ranskalaiset ja aurajuusto dippiä",
-      "Paahdetut tuoreet kasvikset",
-      "Pannukakkua , kermavaahtoa ja kotihilloa",
-      "Pöydässä myös kylmää olutta. Lisäksi JBL kaiuttimesta soi teemaan sopivaa pikkujoulu musiikkia."
+      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
      ]
     },
     {
@@ -838,13 +784,7 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Porsaan Grilli pihvi ja American sour dippi",
-      "\"Supreme De lux \"Kana nacho pelti",
-      "Pippurihärkä ruukku",
-      "Ranskalaiset",
-      "Jasmin Riisiä",
-      "Paahdetut tuoreet kasvikset",
-      "Suklaa-vanilija pehmis"
+      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
      ]
     }
    ]
