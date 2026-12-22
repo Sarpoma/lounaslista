@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T13:23:12+02:00",
+ "generatedAt": "2026-12-22T12:55:34+02:00",
  "weekStart": "2026-12-21",
  "locations": [
   {
@@ -236,7 +236,7 @@
      "date": "2026-12-22",
      "items": [
       "Uunilohi M, G, MU ja Tilli-smetanakastike L, G, MU",
-      "Aasialainen possupata L, G, MU",
+      "Aasialainen possupata M, G, MU",
       "Lihapullat pippurikermakastike ja muusi L, G, MU",
       "Päivittäin vaihtuva jälkiruoka",
       "Päivän kasvisruoka keittiöstä: Kasviskroketit ja tilli-smetanakastike L, G, MU"
@@ -396,45 +396,52 @@
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-21",
+     "date": null,
      "items": [
-      "Kermainen lohikeitto, tuoretta tilliä (L, G)",
-      "Rapeaksi paneroitu broilerin sisäfilee, Thai Sweet Chili -dippi (L, G), perunamuusi (L, G)",
+      "Kermainen",
+      "lohikeitto, tuoretta tilliä (L, G)",
+      "Rapeaksi paneroitu",
+      "broilerin sisäfilee, Thai Sweet Chili -dippi (L, G), perunamuusi (L, G)",
       "Talon pannupihvi, 100 % naudan jauhelihaa, pippurikastikkeella (L, G)",
-      "Valkosipulivoissa paahdettu puna-ahven (L, G)",
-      "Nepalilainen palak paneer tuorella inkiväärillä (G), basmatiriisi(M,G)",
-      "Paahdetut tuoreet kasvikset (M, G,VE)",
-      "Puolukkamousse (L, G)"
+      "Valkosipulivoissa",
+      "paahdettu puna-ahven (L, G)",
+      "Nepalilainen palak",
+      "paneer tuorella inkiväärillä (G), basmatiriisi(M,G)",
+      "Paahdetut tuoreet"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-22",
+     "date": null,
      "items": [
       "Pinaattikeitto (L, G), keitetty kananmuna",
-      "Grillattu Havaijilainen porsaanleike (L, G), uunilohkoperunat (M, G)",
-      "Cloven Butter Chicken (L, G), basmatiriisi(M,G)",
+      "Grillattu Havaijilainen",
+      "porsaanpihvi (L, G), uunilohkoperunat (M, G)",
+      "Cloven Butter",
+      "Chicken (L, G), basmatiriisi(M,G)",
       "Lohikiusaus (L, G)",
-      "Ruusu- ja parsakaaligratiini (VE, G)",
-      "Paahdettu myskikurpitsa ja kesäkurpitsa (M, G, VE)",
-      "Talon piirakka (L), vaniljakastike (L, G)"
+      "Ruusu- ja",
+      "parsakaaligratiini (VE, G)",
+      "Paahdettu",
+      "myskikurpitsa ja kesäkurpitsa (M, G, VE)"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-23",
+     "date": null,
      "items": [
-      "Perinteinen savupotka-hernekeitto (M, G), hienonnettua sipulia ja",
-      "sinappia (VE, G)",
-      "Itsetehdyt lihapullat metsästäjänkastikkeessa (L, G), perunamuusi (L, G)",
-      "Voissa paistetut muikut (L), tillijogurtti (L)",
-      "Paahdettu broileri teriyaki-glaseerauksella (M), jasmiiniriisi(M,G)",
-      "Juures-jalotofupannu ja kasvisnakkeja (VE, G)",
-      "Tuore kasvispaistos (M, G, VE)",
-      "Cloven letut (L), mansikkahilloa (M, G) ja kermavaahtoa (L)",
-      "Gluteeniton vaihtoehto saatavilla erillisestä keittiöstä."
+      "Perinteinen",
+      "savupotka-hernekeitto (M, G), hienonnettua sipulia ja sinappia (VE, G)",
+      "Itsetehdyt",
+      "lihapullat metsästäjänkastikkeessa (L, G), perunamuusi (L, G)",
+      "Voissa paistetut",
+      "muikut (L), tillijogurtti (L)",
+      "Paahdettu broileri",
+      "teriyaki-glaseerauksella (M), jasmiiniriisi(M,G)",
+      "Juures-jalotofupannu",
+      "ja kasvisnakkeja (VE, G)"
      ]
     },
     {
