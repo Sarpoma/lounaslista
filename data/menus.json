@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:55:34+02:00",
+ "generatedAt": "2026-12-23T13:04:04+02:00",
  "weekStart": "2026-12-21",
  "locations": [
   {
@@ -70,8 +70,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
