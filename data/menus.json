@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:04:04+02:00",
+ "generatedAt": "2026-12-24T04:22:51+02:00",
  "weekStart": "2026-12-21",
  "locations": [
   {
@@ -70,8 +70,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -280,60 +280,61 @@
    "hours": "ma-pe",
    "status": "ok",
    "error": null,
-   "week": "2026-12-21",
+   "week": "2026-12-28",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "items": [
-      "Mureaa possunfilettä pekoni-sipulikastikkeessa L, G",
-      "Paholaisen broileria & riisiä L, G",
-      "Paneroitua sitruunakalaa & remoulade-kastiketta L",
+      "Pippuripossua & kermaperunoita L, G",
+      "Sitruunaista savulohipastaa L",
+      "Aurajuusto-uunibroileria L, G",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-22",
+     "date": "2026-12-29",
      "items": [
-      "Juustoista uunimakkaraa L, G",
-      "Jauhelihamureketta kermapippurikastikkeessa L, G",
-      "Kanapihvejä & mango-chilidippiä L",
+      "Igorin makkarapataa L, G",
+      "Possun sisäfilepihvejä & uunijuureksia L, G",
+      "Juustoista palvikalkkunakiusausta L, G",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-23",
+     "date": "2026-12-30",
      "items": [
-      "Grillilohta & sitrus-kermaviilikastiketta L, G",
-      "Mozzarellapizzaa L",
-      "Broilerin siipiä Texas Pete Hot -kastikkeessa L, G",
+      "XL-lihapullat L, G & perinteistä ruskeakastiketta M",
+      "Yrttibroileria & paistettua riisiä L, G",
+      "Paistettua kalaa & ruohosipulimajoneesia L",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-24",
+     "date": "2026-12-31",
      "items": [
-      "Jouluaatto",
-      "Olemme suljettu",
-      "Hyvää joulua!"
+      "Possunleikkeitä & valkosipulivoita L",
+      "Höyrynakkeja G, M",
+      "Täytettyjä pinaattilettuja L",
+      "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-25",
+     "date": "2027-01-01",
      "items": [
-      "Joulupäivä",
+      "Uudenvuodenpäivä",
       "Olemme suljettu",
-      "Hyvää joulua!"
+      "Hyvää uutta vuotta!"
      ]
     }
    ]
