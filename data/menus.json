@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T20:46:45+02:00",
- "weekStart": "2026-12-21",
+ "generatedAt": "2026-12-28T04:03:36+02:00",
+ "weekStart": "2026-12-28",
  "locations": [
   {
    "id": "linnakallio",
@@ -19,8 +19,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-13:30",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": "2026-12-21",
    "image": null,
    "days": [
@@ -70,8 +70,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": null,
    "image": null,
    "days": [
@@ -346,8 +346,8 @@
    "location": "linnakallio",
    "area": "Pirkkala",
    "hours": "ma-pe 10:30-14:00",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": "2026-12-21",
    "image": null,
    "days": [
@@ -389,8 +389,8 @@
    "location": "juhanilantie",
    "area": "Vantaa",
    "hours": "ma-pe",
-   "status": "ok",
-   "error": null,
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
    "week": "2026-12-28",
    "image": null,
    "days": [
@@ -682,9 +682,9 @@
    "location": "juhanilantie",
    "area": "Kalustetie 1",
    "hours": "ma-pe 10:00-16:00",
-   "status": "ok",
-   "error": null,
-   "week": "2026-12-21",
+   "status": "stale",
+   "error": "could not re-read the site; showing the last menu we got",
+   "week": null,
    "image": null,
    "days": [
     {
@@ -774,7 +774,7 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
+      "Avaamme to 7.1"
      ]
     },
     {
@@ -782,7 +782,7 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
+      "Avaamme to 7.1"
      ]
     },
     {
@@ -790,7 +790,7 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
+      "Avaamme to 7.1"
      ]
     },
     {
@@ -798,7 +798,7 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
+      "Avaamme to 7.1"
      ]
     },
     {
@@ -806,7 +806,7 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "Rauhaisaa Joulua ja Uuttavuotta. Avaamme to 7.1"
+      "Avaamme to 7.1"
      ]
     }
    ]
