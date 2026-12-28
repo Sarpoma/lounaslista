@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T04:03:36+02:00",
+ "generatedAt": "2026-12-28T09:35:26+02:00",
  "weekStart": "2026-12-28",
  "locations": [
   {
@@ -70,8 +70,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -223,11 +223,11 @@
      "label": "Maanantai",
      "date": "2026-12-28",
      "items": [
-      "Joulukinkku sinappikastikkeessa L, G, MU",
-      "Lime-persiljakalaleike MU & Jogurttikastike L, G, MU",
-      "Lihapullat pippurikermakastike ja muusi L, G, MU",
+      "Ylikypsääpossu Sienikastikkeessa L, G, MU",
+      "Broileri sitrus-valkoviini kastikkeessa L, G, MU",
+      "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
       "Päivittäin vaihtuva jälkiruoka",
-      "Päivän kasvisruoka keittiöstä: Mexican Kasvispihvi VE, G & jogurttikastike L, G, MU"
+      "Päivän kasvisruoka keittiöstä: punajuuripihvi L,G,MU sitrus-valkoviini kastikkeessa"
      ]
     },
     {
@@ -235,11 +235,11 @@
      "label": "Tiistai",
      "date": "2026-12-29",
      "items": [
-      "Uunilohi M, G, MU ja Tilli-smetanakastike L, G, MU",
-      "Aasialainen possupata M, G, MU",
-      "Lihapullat pippurikermakastike ja muusi L, G, MU",
+      "Kermainen Pyttipannu L, G, MU",
+      "Butter Chicken L,G,MU",
+      "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
       "Päivittäin vaihtuva jälkiruoka",
-      "Päivän kasvisruoka keittiöstä: Kasviskroketit ja tilli-smetanakastike L, G, MU"
+      "Päivän kasvisruoka keittiöstä: Kasvis pyttipannu L,G,MU"
      ]
     },
     {
@@ -247,10 +247,11 @@
      "label": "Keskiviikko",
      "date": "2026-12-30",
      "items": [
-      "Riistakäristys, Puolukkahillo M, G, MU",
-      "Broileri chili-valkosipulikastikkeessa L,G,MU",
-      "Lihapullat, pippurikermakastike ja muusi L, G, MU",
-      "Päivän kasvisruoka keittiöstä: Tofua chili-valkosipulikastikkeessa L, G, MU"
+      "Lasagne (saa myös glut) VL.",
+      "Paholaisen broileri vuohenjuustolla L, G, MU",
+      "Lihapyörykät, pippurikermakastike ja muusi L,G,MU",
+      "Päivittäin vaihtuva jälkiruoka",
+      "Päivän kasvisruoka keittiöstä: Kasvislasagne VL"
      ]
     },
     {
@@ -258,7 +259,12 @@
      "label": "Torstai",
      "date": "2026-12-31",
      "items": [
-      "Hyvää joulua!"
+      "Kievin kana Mango-curry majo",
+      "Nakkeja",
+      "Lihapyörykät pippurikermakastike ja muusi L,G,MU",
+      "Pannukakku, hillo ja Kermavaahto L",
+      "Hernekeitto M,G,MU",
+      "Päivän kasvisruoka keittiöstä: Kukkakaaliwings ja mango-curry majoneesi L"
      ]
     },
     {
@@ -346,8 +352,8 @@
    "location": "linnakallio",
    "area": "Pirkkala",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": "2026-12-21",
    "image": null,
    "days": [
@@ -389,8 +395,8 @@
    "location": "juhanilantie",
    "area": "Vantaa",
    "hours": "ma-pe",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": "2026-12-28",
    "image": null,
    "days": [
@@ -682,64 +688,68 @@
    "location": "juhanilantie",
    "area": "Kalustetie 1",
    "hours": "ma-pe 10:00-16:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
-   "week": null,
+   "status": "ok",
+   "error": null,
+   "week": "2026-12-28",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "items": [
-      "Lohikeitto (G, L)",
-      "Punaviinihärkä (G, M)",
-      "Maustettu broilerinfilee, cheddar-jalapeenokastike (G, L)",
-      "Makaronilaatikko (naudanlihaa) (L)",
-      "Välimeren täytetyt paprikat (G, L)",
-      "Piparit, glögi ja jouluinen rahka (G, L)"
+      "Tom Yum -kanakeitto (G, L)",
+      "Aurajuustobroileri (G, L)",
+      "Naudan jauhelihapannupihvi chilisalsakastikkeessa (G, L)",
+      "Tonnikalaspagetti (L)",
+      "Kasvisratatouille (G, L)",
+      "Talon juustokakku (L)"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-22",
+     "date": "2026-12-29",
      "items": [
-      "Porkkanasosekeitto (G, M)",
-      "Kermainen pippuribroileri (G, L)",
-      "Paneroitu punakampela ja tartarkastike (L)",
-      "Jauheliha-chili con carne ja tacokastike (G, L)",
-      "Hunajaiset uunijuurekset (G, L)",
-      "Joulutortut ja glögi (L)"
+      "Tomaattikeitto (G, L)",
+      "Naudan paahtopaisti & rosépippurikastike",
+      "Fish & Chips, tartarkastike (L)",
+      "Pasta al pollo, parmesaanijuusto (L)",
+      "Herkkusienirisotto (G, VEG)",
+      "Trooppinen hedelmärahka (G, L)"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-23",
+     "date": "2026-12-30",
      "items": [
-      "Sipulikeitto (G, VEG)",
-      "Mummon lihapullat ja ruskeakastike (G, L)",
-      "Broileri Madras (G, L)",
-      "Pepperonipasta (L)",
-      "Kreikkalainen fetamunakas (G, L)",
-      "Banaani-kanelimousse ja munkit (L)"
+      "Kasviskeitto (G, VEG)",
+      "Unkarilainen härkägulassi & tomaattikastike (G, M)",
+      "Broileri hollandaisekastikkeessa (G, L)",
+      "Pasta carbonara (L)",
+      "Uunitomaatit & tofu (G, VEG)",
+      "Marjakakku & vaniljakastike (L)"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-24",
+     "date": "2026-12-31",
      "items": [
-      "Olemme kiinni. Hyvää joulua!"
+      "Beef fajitas, guacamole- ja tacokastike & tortillaleipä (L)",
+      "Buffalosiivet kermaisella ranch-dipillä (G, L)",
+      "Mehevä jauheliha-juustolasagne (naudanlihaa) (L)",
+      "Paahdetut kasvikset (G, VEG)",
+      "Suklaabrowniet (L)"
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2026-12-25",
+     "date": "2027-01-01",
      "items": [
-      "Olemme kiinni. Hyvää joulua!"
+      "Olemme suljettuina.  Hyvää uutta vuotta!"
      ]
     }
    ]
