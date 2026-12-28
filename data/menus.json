@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T09:35:26+02:00",
+ "generatedAt": "2026-12-28T14:41:14+02:00",
  "weekStart": "2026-12-28",
  "locations": [
   {
@@ -80,12 +80,12 @@
      "label": "Maanantai",
      "date": null,
      "items": [
-      "Uunimakkaraa kolmenpippurin kermaisessa kastikkeessa ja paahdetulla sipulilla G, L",
-      "Paahdettua broilerin paistileikettä tulisella mango-jalapeno glaseerauksella G, L",
-      "Pasta Carbonara ja kasa rapeeta pekonia ja parmesaania päällä L",
+      "Mausteäijjän mausteista Massaman-Currya paahdetun broilerin kera G, L",
+      "Naapurin muorin perinteisen parempi uunimakkara & tillivoiperunat L",
+      "Pasta Carbonara, jossa hitoksee pekonia & parmesaania L",
       "Lihapullat kastikkeessa & perunamuusi G, L",
-      "Paahdetut maalaistyyliset porkkanat keventäjän suolalla G, M",
-      "Perinteinen jauhelihakeitto G, M"
+      "Paahdetut uunijuurekset hunajalla talon tapaan G, L",
+      "Basilikalla höystetty tomaattikeitto G, L"
      ]
     },
     {
@@ -93,12 +93,12 @@
      "label": "Tiistai",
      "date": null,
      "items": [
-      "Yön yli haudutettua sikamaista possua herrasmiesmäisessä CowBoy-kastikkeessa G, L",
-      "Grillatut broitsunsisäfileet tulisemman pojan TexasPete- soosissa, ristikkoperunat, auradippi G, L",
-      "Köökin omavalintainen pizza L",
-      "Lihapullat kastikkeessa G, L",
-      "Sweet chilillä marinoitua kukkakaalia G, M",
-      "Siskonmakkarasoppaa kirkkaassa liemessä G, M"
+      "Uuniin unohdettua kassleria tummassa Teriyakikastikkeessa & kermaiset perunat G, L",
+      "Paneroitu & paistettu puna-ahvenen palanen & tartardippi L",
+      "Köökin mielivaltainen pizza L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Tuoreita herkkusieniä & kesäkurpitsaa timjamilla marinoituna G, L",
+      "Samettinen bataattikookossosekeitto & siemensekoitus G, M"
      ]
     },
     {
@@ -106,14 +106,12 @@
      "label": "Keskiviikko",
      "date": null,
      "items": [
-      "HUOM! SULJEMME POIKKEUKSELLISESTI 13.00!",
-      "Paistettua & paneroitua porsaan leikettä + limevalkosipulidippi L",
-      "Herkkusuiden nachopelti jauhelihasta höysteellä salsaa, jalapenoo, smetanaa yms. L",
-      "Köökinkin mielivaltainen pizza L",
-      "Broilerin siivet SIIPIWEIKKOJEN soosseilla ja ranskikset G, L",
-      "Lihapullat kastikkeessa G, L",
-      "Voissa paahdetut maissintähkät G, L",
-      "Jaloilla murskattua samettisen pehmeää tomaattikeittoa G, L"
+      "Mausteisemman mamman Chipotle Glace marinoitua & grillattua porsaan ribsiä G, M",
+      "Grillattua broilerin rintafilettä pippurimix-tuorejuustokastikkeen kera G, L",
+      "Pihlajakadun makkaravoileipä kaikilla mausteilla & osittaisilla höysteillä L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Höyrytettyä parsakaalia & ruusukaalia G, L",
+      "Kermaisen sienestäjän metsäsienisoppa G, L"
      ]
     },
     {
@@ -121,8 +119,14 @@
      "label": "Torstai",
      "date": null,
      "items": [
-      "SULJETTU",
-      "RAUHALLISTA JOULUN AIKAA!"
+      "SULJEMME 13.00! Hyvää uutta vuotta!!",
+      "Liian kuumalla pannulla paistettua porsaan paneroitua leikettä & BBQ-dippi L",
+      "Viiksekkään keittäjän jauhelihanachoherkku smetanalla ja jalapenoilla G, L",
+      "Broilerin siivet Siipiweikkojen soosseilla, auradippi & ranskikset G, L",
+      "Lihapullat kastikkeessa & perunamuusi G, L",
+      "Höyrytettyä kukkakaalia & herneitä keventäjän suolalla G, M",
+      "Hernekeitto G, M (saa kasvis)",
+      "Oman leipurin pannukakku & marjahillo L, saa glut."
      ]
     },
     {
@@ -130,8 +134,7 @@
      "label": "Perjantai",
      "date": null,
      "items": [
-      "SULJETTU",
-      "RAUHALLISTA JOULUN AIKAA!"
+      "SULJETTU"
      ]
     }
    ]
@@ -764,7 +767,7 @@
    "status": "ok",
    "error": null,
    "week": "2026-12-28",
-   "image": "https://cdn.prod.website-files.com/6a5757dd1c62f83f7a16d6c2/6b311ed0771ed18935fdcf2b_vko%2053%20fajo%20ig(1).png",
+   "image": "https://cdn.prod.website-files.com/6a5757dd1c62f83f7a16d6c2/6b322f702c74edb25a7bba1d_vko%2053%20fajo%20ig(1).png",
    "days": []
   },
   {
