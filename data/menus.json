@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:41:14+02:00",
+ "generatedAt": "2026-12-29T09:49:01+02:00",
  "weekStart": "2026-12-28",
  "locations": [
   {
@@ -19,46 +19,44 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-13:30",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
-   "week": "2026-12-21",
+   "status": "ok",
+   "error": null,
+   "week": null,
    "image": null,
    "days": [
     {
-     "weekday": 0,
-     "label": "Maanantai",
-     "date": "2026-12-21",
-     "items": [
-      "Coca Colassa marinoitua karamellipossua M, G, MU",
-      "Bearnaisekanaa VL, G",
-      "Mustapapupihvejä V, G sekä hot honey-dippiä L, G",
-      "Yrttiperunaa V, G",
-      "Villiriisiä V, G",
-      "Uunissa paahdettuja tomaatteja V, G",
-      "Piparkakkurahkaa L"
-     ]
-    },
-    {
-     "weekday": 1,
-     "label": "Tiistai",
-     "date": "2026-12-22",
-     "items": [
-      "Marry me-kanaa – aurinkokuivattua tomaattia ja parmesaania sekä valkosipulia L, G",
-      "BBQ-pulled pork hodareita, aiolia sekä paahdettua sipulia M",
-      "Falafelpyöryköitä V, G",
-      "Riisiä V, G",
-      "Kauden kasviksia V, G",
-      "Jälkiruokakeksiä"
-     ]
-    },
-    {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-23",
+     "date": null,
      "items": [
-      "Olemme suljettuna 23.12.2026–6.1.2027",
-      "Hyvää joulua ja rauhallista uutta vuotta!",
-      "Avaamme jälleen torstaina 7.1.2027, lämpimästi tervetuloa!"
+      "Hyvää loppiaista!"
+     ]
+    },
+    {
+     "weekday": 3,
+     "label": "Torstai",
+     "date": null,
+     "items": [
+      "Pinaatti-fetatäytteistä paneroitua kalaa L sekä tillikermaviiliä L",
+      "Butter chicken – intialaista voikanaa L, G, MU",
+      "Palak paneer leipäjuustosta L, G, MU",
+      "Basmatriisiä V, G",
+      "Kermaperunaa L, G",
+      "Inkiväärillä maustettuja porkkanapölkkyjä V, G",
+      "Luumu-vaniljarahkavaahtoa L, G"
+     ]
+    },
+    {
+     "weekday": 4,
+     "label": "Perjantai",
+     "date": null,
+     "items": [
+      "Cherry BBQ paahdettua kananpoikaa M, G, MU",
+      "Pepperoni-ananaspizzaa L",
+      "Feta-paprikapizzaa sekä marinoitua punasipulia ja rucolaa L",
+      "Riisiä V, G sekä paahdettua perunaa V, G",
+      "Paahdettua parsakaalia ja kukkakaalia V, G",
+      "Jälkiruokakeksiä"
      ]
     }
    ]
