@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:29:54+02:00",
+ "generatedAt": "2026-12-30T13:27:18+02:00",
  "weekStart": "2026-12-28",
  "locations": [
   {
@@ -68,8 +68,8 @@
    "location": "linnakallio",
    "area": "Linnakallio",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": null,
    "image": null,
    "days": [
@@ -353,8 +353,8 @@
    "location": "linnakallio",
    "area": "Pirkkala",
    "hours": "ma-pe 10:30-14:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
+   "status": "ok",
+   "error": null,
    "week": "2026-12-21",
    "image": null,
    "days": [
@@ -689,9 +689,9 @@
    "location": "juhanilantie",
    "area": "Kalustetie 1",
    "hours": "ma-pe 10:00-16:00",
-   "status": "stale",
-   "error": "could not re-read the site; showing the last menu we got",
-   "week": null,
+   "status": "ok",
+   "error": null,
+   "week": "2026-12-28",
    "image": null,
    "days": [
     {
@@ -726,7 +726,7 @@
      "date": "2026-12-30",
      "items": [
       "Kasviskeitto (G, VEG)",
-      "Unkarilainen härkägulassi & tomaattikastike (G, M)",
+      "naudan-jauheliha pannupihvit cheddarjuusto kastike G,L",
       "Broileri hollandaisekastikkeessa (G, L)",
       "Pasta carbonara (L)",
       "Uunitomaatit & tofu (G, VEG)",
