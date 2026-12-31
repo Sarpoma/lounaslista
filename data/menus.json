@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:27:18+02:00",
+ "generatedAt": "2026-12-31T04:24:30+02:00",
  "weekStart": "2026-12-28",
  "locations": [
   {
@@ -355,37 +355,16 @@
    "hours": "ma-pe 10:30-14:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-21",
+   "week": "2027-01-04",
    "image": null,
    "days": [
     {
-     "weekday": 0,
-     "label": "Maanantai",
-     "date": "2026-12-21",
+     "weekday": 3,
+     "label": "Torstai",
+     "date": "2027-01-07",
      "items": [
-      "Maanantain makumatka Välimerelle:",
-      "Kanagyros, Pitaleipää, Tomaattiriisiä & Jogurttidippiä L",
-      "Kermainen lohikeitto L,G",
-      "Jälkkärikahvit",
-      "Lounasbuffa lomailee",
-      "22.12.2026 – 06.01.2027",
-      "Nähdään jälleen torstaina",
-      "07.01.2027!",
-      "Iloista Joulunaikaa!",
-      "Jouluruokatilausten nouto:"
+      "Kiitos kuluneesta vuodesta!"
      ]
-    },
-    {
-     "weekday": 1,
-     "label": "Tiistai",
-     "date": "2026-12-22",
-     "items": []
-    },
-    {
-     "weekday": 2,
-     "label": "Keskiviikko",
-     "date": "2026-12-23",
-     "items": []
     }
    ]
   },
