@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T13:45:59+02:00",
- "weekStart": "2026-12-28",
+ "generatedAt": "2027-01-01T04:36:05+02:00",
+ "weekStart": "2026-12-21",
  "locations": [
   {
    "id": "linnakallio",
@@ -288,61 +288,60 @@
    "hours": "ma-pe",
    "status": "ok",
    "error": null,
-   "week": "2026-12-28",
+   "week": "2027-01-04",
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-28",
+     "date": "2027-01-04",
      "items": [
-      "Pippuripossua & kermaperunoita L, G",
-      "Sitruunaista savulohipastaa L",
-      "Aurajuusto-uunibroileria L, G",
+      "Marry me -broilerin paistileikkeitä L, G",
+      "Täytettyä uunimakkaraa L, G",
+      "Kermaista jauheliharisottoa L, G",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-29",
+     "date": "2027-01-05",
      "items": [
-      "Igorin makkarapataa L, G",
-      "Possun sisäfilepihvejä & uunijuureksia L, G",
-      "Juustoista palvikalkkunakiusausta L, G",
+      "Ylikypsää tomaattista possuragua L, G",
+      "Broilerin koipinuijia & mausteista BBQ-kastiketta L, G",
+      "Rapeita lohileikkeitä & kylmää sitruunajogurttikastiketta L",
       "Jälkiruoka & kahvi"
      ]
     },
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-30",
+     "date": "2027-01-06",
      "items": [
-      "XL-lihapullat L, G & perinteistä ruskeakastiketta M",
-      "Yrttibroileria & paistettua riisiä L, G",
-      "Paistettua kalaa & ruohosipulimajoneesia L",
-      "Jälkiruoka & kahvi"
+      "Loppiainen",
+      "Olemme suljettu"
      ]
     },
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-31",
+     "date": "2027-01-07",
      "items": [
-      "Possunleikkeitä & valkosipulivoita L",
-      "Höyrynakkeja G, M",
-      "Täytettyjä pinaattilettuja L",
-      "Jälkiruoka & kahvi"
+      "Teriyaki-naudanlihawokkia L",
+      "Kermaista riistapataa & puolukkaa L, G",
+      "Lentävä jaakoppi (kanaa, pekonia, pähkinää) L, G",
+      "Pannukakkua hillolla ja kermavaahdolla & kahvi"
      ]
     },
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2027-01-01",
+     "date": "2027-01-08",
      "items": [
-      "Uudenvuodenpäivä",
-      "Olemme suljettu",
-      "Hyvää uutta vuotta!"
+      "Hampurilaisbuffet",
+      "jauheliha- & kanapihvejä",
+      "broilerin siipiä / paneroitua kanaa",
+      "sipulirenkaita"
      ]
     }
    ]
@@ -671,13 +670,13 @@
    "hours": "ma-pe 10:00-16:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-28",
+   "week": null,
    "image": null,
    "days": [
     {
      "weekday": 0,
      "label": "Maanantai",
-     "date": "2026-12-28",
+     "date": null,
      "items": [
       "Tom Yum -kanakeitto (G, L)",
       "Aurajuustobroileri (G, L)",
@@ -690,7 +689,7 @@
     {
      "weekday": 1,
      "label": "Tiistai",
-     "date": "2026-12-29",
+     "date": null,
      "items": [
       "Tomaattikeitto (G, L)",
       "Naudan paahtopaisti & rosépippurikastike",
@@ -703,7 +702,7 @@
     {
      "weekday": 2,
      "label": "Keskiviikko",
-     "date": "2026-12-30",
+     "date": null,
      "items": [
       "Kasviskeitto (G, VEG)",
       "naudan-jauheliha pannupihvit cheddarjuusto kastike G,L",
@@ -716,7 +715,7 @@
     {
      "weekday": 3,
      "label": "Torstai",
-     "date": "2026-12-31",
+     "date": null,
      "items": [
       "Beef fajitas, guacamole- ja tacokastike & tortillaleipä (L)",
       "Buffalosiivet kermaisella ranch-dipillä (G, L)",
@@ -728,7 +727,7 @@
     {
      "weekday": 4,
      "label": "Perjantai",
-     "date": "2027-01-01",
+     "date": null,
      "items": [
       "Olemme suljettuina.  Hyvää uutta vuotta!"
      ]
@@ -744,7 +743,7 @@
    "hours": "ma-pe 10:30-14:00",
    "status": "ok",
    "error": null,
-   "week": "2026-12-28",
+   "week": null,
    "image": "https://cdn.prod.website-files.com/6a5757dd1c62f83f7a16d6c2/6b322f702c74edb25a7bba1d_vko%2053%20fajo%20ig(1).png",
    "days": []
   },
